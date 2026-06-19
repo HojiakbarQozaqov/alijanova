@@ -1,0 +1,2372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daria Alijonova</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="az-catalog.css">
+    <link rel="stylesheet" href="uz-catalog.css">
+    <link rel="stylesheet" href="tr-catalog.css">
+    <link rel="stylesheet" href="team-concept.css">
+    <link rel="stylesheet" href="lawyer-profile.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader">
+    <div class="preloader__inner">
+        <div class="preloader__logo">
+            <svg viewBox="0 0 60 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M30 3L5 14V33C5 50 17 63 30 69C43 63 55 50 55 33V14L30 3Z"
+                      fill="#131313" stroke="#c9a84c" stroke-width="1.8"/>
+                <path d="M30 10L12 19V33C12 46 20 57 30 62C40 57 48 46 48 33V19L30 10Z"
+                      fill="#1d1d1d"/>
+                <text x="30" y="43" text-anchor="middle" fill="#c9a84c"
+                      font-size="17" font-weight="bold" font-family="Playfair Display,Georgia,serif">MH</text>
+            </svg>
+        </div>
+        <div class="preloader__name">Daria Alijonova</div>
+        <div class="preloader__sub">Huquqshunoslik bo'yicha advakat</div>
+        <div class="preloader__bar">
+            <div class="preloader__bar-fill"></div>
+        </div>
+    </div>
+</div>
+
+<div class="quick-guide">
+    <a href="#" class="quick-guide__btn" id="quickGuideBtn">Tezkor Qo'llanma</a>
+</div>
+
+<!-- Quick Guide Drawer -->
+<div class="qg-overlay" id="qgOverlay"></div>
+<div class="qg-drawer" id="qgDrawer">
+    <button class="qg-drawer__close" id="qgClose">&times;</button>
+
+    <h2 class="qg-drawer__title">Tezkor qo'llanma</h2>
+    <p class="qg-drawer__desc">Daria Alijonova O'zbekistondagi eng yaxshi advokatlar qatoriga kiradi. Bizning nomimizning o'zi sug'urta kompaniyalarini qo'rqitadi. Biz qonunni yaxshi ko'ramiz, qonunni o'rgatamiz!</p>
+
+    <hr class="qg-drawer__divider">
+
+    <h3 class="qg-drawer__subtitle">Muhim Faktlar - Shaxsiy Jarohatlar Bo'yicha Advokat</h3>
+    <ul class="qg-drawer__list">
+        <li>Shimoliy Alabama avtohalokatlari bo'yicha mutaxassislar</li>
+        <li>Biz mijozlarimiz uchun yuzlab millionlarni qaytarib oldik</li>
+        <li>O'rtacha hisobda biz boshqa advokatlarga qaraganda 6-7 baravar ko'proq undiramiz</li>
+        <li>Siz bevosita hamkor advokat bilan ishlaysiz</li>
+        <li>Bepul maslahatlar</li>
+        <li>Cho'ntakdan to'lov yo'q</li>
+        <li>Faqat yutsangiz to'lang</li>
+        <li>Mijoz har doim advokatdan ko'proq narsani oladi</li>
+    </ul>
+
+    <hr class="qg-drawer__divider">
+
+    <h3 class="qg-drawer__subtitle">Biz Bilan Bog'lanish</h3>
+    <div class="qg-drawer__form">
+        <input type="text" class="qg-drawer__input" placeholder="To'liq Ism">
+        <input type="tel" class="qg-drawer__input" placeholder="Telefon">
+        <input type="email" class="qg-drawer__input" placeholder="Elektron Pochta">
+        <div class="qg-drawer__submit-row">
+            <button class="qg-drawer__submit">Yuborish &rarr;</button>
+        </div>
+    </div>
+</div>
+
+<div class="util-bar">
+    <div class="container-fluid px-4">
+        <div class="util-bar__links">
+            <a href="#" class="util-bar__link">
+                <i class="fas fa-comment-dots"></i>
+                Chat
+            </a>
+            <a href="#" class="util-bar__link">
+                <i class="fas fa-search"></i>
+                Qidiruv
+            </a>
+            <a href="./adminDashboard/login.html" class="util-bar__link util-bar__link--admin" title="Admin panel">
+                <i class="fas fa-user-shield"></i>
+                Admin
+            </a>
+            <div class="lang-switch" data-i18n-skip>
+                <button type="button" class="lang-switch__btn" data-lang="uz">UZ</button>
+                <button type="button" class="lang-switch__btn" data-lang="ru">RU</button>
+                <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<header class="site-header" id="site-header">
+    <div class="container-fluid px-4">
+        <div class="site-header__inner">
+
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <div class="logo__shield">
+                    <svg viewBox="0 0 60 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M30 3L5 14V33C5 50 17 63 30 69C43 63 55 50 55 33V14L30 3Z"
+                              fill="#131313" stroke="#c9a84c" stroke-width="1.8"/>
+                        <path d="M30 10L12 19V33C12 46 20 57 30 62C40 57 48 46 48 33V19L30 10Z"
+                              fill="#1d1d1d"/>
+                        <text x="30" y="43" text-anchor="middle" fill="#c9a84c"
+                              font-size="17" font-weight="bold" font-family="Playfair Display,Georgia,serif">MH</text>
+                    </svg>
+                </div>
+                <div class="logo__text">
+                    <span class="logo__name">Daria Alijonova </span>
+                    <span class="logo__separator"></span>
+                    <span class="logo__sub">Huquqshunoslik bo'yicha advokat</span>
+                </div>
+            </a>
+            <nav class="main-nav d-none d-xl-flex">
+                <ul class="main-nav__list">
+                    <li class="nav-item mega-item">
+                        <a class="nav-link active mega-toggle" href="#">
+                            Shaxsiy ishlar <i class="fas fa-chevron-down mega-arrow"></i>
+                        </a>
+                        <div class="mega-menu">
+                            <div class="mega-menu__inner">
+                                <div class="mega-menu__flags">
+                                    <div class="flag-item flag-item--uz" data-country="O'zbekiston">
+                                        <div class="flag-item__glow"></div>
+                                        <svg class="flag-item__svg" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+                                            <rect width="60" height="13.3" fill="#1EB2FE"/>
+                                            <rect y="13.3" width="60" height="13.4" fill="#FFFFFF"/>
+                                            <rect y="26.7" width="60" height="13.3" fill="#23B14D"/>
+                                            <rect y="12.3" width="60" height="1" fill="#E8172B"/>
+                                            <rect y="26.7" width="60" height="1" fill="#E8172B"/>
+                                            <circle cx="11" cy="6.5" r="3.5" fill="white"/>
+                                            <circle cx="12.5" cy="6.5" r="3.5" fill="#1EB2FE"/>
+                                            <circle cx="16.5" cy="5.8" r="0.65" fill="white"/>
+                                            <circle cx="18.5" cy="5.8" r="0.65" fill="white"/>
+                                            <circle cx="20.5" cy="5.8" r="0.65" fill="white"/>
+                                        </svg>
+                                        <span class="flag-item__label">O'zbekiston</span>
+                                    </div>
+
+                                    <div class="flag-item flag-item--tr" data-country="Turkiya">
+                                        <div class="flag-item__glow"></div>
+                                        <svg class="flag-item__svg" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+                                            <rect width="60" height="40" fill="#E30A17"/>
+                                            <circle cx="24" cy="20" r="8" fill="white"/>
+                                            <circle cx="27" cy="20" r="6.5" fill="#E30A17"/>
+                                            <polygon points="35,20 33.2,25.5 38.4,22 31.6,22 36.8,25.5" fill="white" transform="rotate(-15,35,20)"/>
+                                        </svg>
+                                        <span class="flag-item__label">Turkiya</span>
+                                    </div>
+
+                                    <div class="flag-item flag-item--az" data-country="Ozarbayjon">
+                                        <div class="flag-item__glow"></div>
+                                        <svg class="flag-item__svg" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+                                            <rect width="60" height="13.3" fill="#0092BC"/>
+                                            <rect y="13.3" width="60" height="13.4" fill="#E8002D"/>
+                                            <rect y="26.7" width="60" height="13.3" fill="#00AF66"/>
+                                            <circle cx="29" cy="20" r="5.5" fill="white"/>
+                                            <circle cx="31" cy="20" r="4.5" fill="#E8002D"/>
+                                            <polygon points="36,20 34.6,24 38.6,21.5 33.4,21.5 37.4,24" fill="white" transform="rotate(-15,36,20)"/>
+                                        </svg>
+                                        <span class="flag-item__label">Ozarbayjon</span>
+                                    </div>
+                                </div>
+                                <!-- Chap panel: kategoriyalar -->
+                                <div class="mega-menu__sidebar">
+                                    <div class="mega-cat active" data-cat="yth">YTH va haydovchilik huquqidan mahrum qilish</div>
+                                    <div class="mega-cat" data-cat="jinoyat">Jinoyat-huquqiy himoya va White-Collar Crime</div>
+                                    <div class="mega-cat" data-cat="mobillik-kalit">Global mobillik va viza xizmatlari "kalit topshirish"</div>
+                                    <div class="mega-cat" data-cat="korporativ">Korporativ huquq va M&amp;A</div>
+                                    <div class="mega-cat" data-cat="innovatsiya">Innovatsiyalar, raqamli va kosmik huquq</div>
+                                    <div class="mega-cat" data-cat="mamuriy">Ma'muriy huquq va transport</div>
+                                    <div class="mega-cat" data-cat="soliq">Soliqlar, moliya va kadrlar</div>
+                                    <div class="mega-cat" data-cat="private-client">Xususiy kapital (Private Client)</div>
+                                    <div class="mega-cat" data-cat="ip">Intellektual mulk (IP)</div>
+                                    <div class="mega-cat" data-cat="debt">Qarzdorlikni undirish va tijorat nizolari</div>
+                                    <div class="mega-cat" data-cat="oila">Oila huquqi va aliment majburiyatlari</div>
+                                    <div class="mega-cat" data-cat="global-mobillik">Global mobillik va viza xizmatlari</div>
+                                </div>
+                                <!-- O'ng panel: tafsilotlar -->
+                                <div class="mega-menu__content">
+
+                                    <div class="mega-panel active" data-panel="yth">
+                                        <div class="mega-grid">
+                                            <a href="#" class="mega-item-card"><i class="fas fa-scale-balanced"></i><span class="mc-title">YTH va haydovchilik huquqidan mahrum qilish ishlari bo'yicha himoya: Ekspert darajasi</span><span class="mc-desc">Biz har bir yo'l-transport hodisasini shunchaki tasodif emas, balki chuqur protsessual audit va strategik himoyani talab qiladigan murakkab yuridik keys sifatida ko'ramiz. Yondashuvimiz boshqaruvchi hamkorning sud tizimidagi noyob ish tajribasiga asoslanadi, bu bizga ayblov pozitsiyasidagi boshqalarga ko'rinmaydigan zaif nuqtalarni ko'rish imkonini beradi.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-file-contract"></i><span class="mc-title">Dalillar bazasini chuqur yuridik audit qilish</span><span class="mc-desc">YTH materiallarini xalqaro korporativ audit standartlari asosida tahlil qilamiz: transport vositalarini ro'yxatdan o'tkazish guvohnomalari, sug'urta polislari va ko'zdan kechirish dalolatnomalarini sinchkovlik bilan tekshiramiz.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-clipboard-check"></i><span class="mc-title">Dalillarni yig'ish va qayd etish</span><span class="mc-desc">Ko'pincha buzilishlar bilan rasmiylashtiriladigan hodisalar reyestrlari va bayonnomalari bilan ishlaymiz, dalillarni yig'amiz va protsessual jihatdan to'g'ri qayd etamiz.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-user-shield"></i><span class="mc-title">Ishonchnoma asosida tahlil</span><span class="mc-desc">Rasmiy vakillik mexanizmlari orqali to'liq o'zaro hamkorlikni o'z zimmamizga olamiz va ishonchnoma bo'yicha vakolatlarni amalga oshiramiz.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-gavel"></i><span class="mc-title">Haydovchilik huquqidan mahrum qilishning oldini olish</span><span class="mc-desc">Haydovchilik huquqidan mahrum qilish eng og'ir chora bo'lib, biz nazorat organlarining protsessual xatolaridan foydalangan holda uni nizolashishga intilamiz.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-search"></i><span class="mc-title">"Sud nigohi" strategiyasi</span><span class="mc-desc">Sud tizimidagi xizmat tajribasiga tayanib, YHXX xodimlari harakatlarining qonuniyligini bayonnoma tuzishdan tortib ekspertizalar o'tkazishgacha har bir bosqichda tekshiramiz.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-landmark"></i><span class="mc-title">Ma'muriy sudlarda himoya</span><span class="mc-desc">Agar davlat organlari hujjatlari haydovchi huquqlarini buzsa, ularni noqonuniy deb topish bo'yicha nizolarda mijozlar manfaatlarini himoya qilamiz.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-route"></i><span class="mc-title">Muqobil yechimlar</span><span class="mc-desc">Transport vositasini boshqarish huquqidan mahrum qilish sanksiyasini istisno etish uchun huquqbuzarliklarni qayta kvalifikatsiya qilish ustida ishlaymiz.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-building-shield"></i><span class="mc-title">Davlat organlari bilan munosabatlar</span><span class="mc-desc">O'zbekistonda huquqni muhofaza qilish va sud organlari bilan muloqot alohida professionallikni talab qiladi. Biz mijozga nisbatan korrupsion risklar va ma'muriy bosimning oldini oluvchi huquqiy qalqon sifatida ish tutamiz.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-triangle-exclamation"></i><span class="mc-title">Mansabdor shaxslar harakatlarini shikoyat qilish</span><span class="mc-desc">Tajribamiz mansabdor shaxslar qonun doirasidan chetga chiqsa, ularning harakatlarini samarali shikoyat qilish imkonini beradi.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-hand-holding-dollar"></i><span class="mc-title">Zararni undirish</span><span class="mc-desc">Sug'urta kompaniyalari va xususiy shaxslar bilan umumiy yurisdiksiya sudlaridagi nizolarni yuridik hamrohlik qilamiz.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-shield-halved"></i><span class="mc-title">Jinoyat-huquqiy himoya</span><span class="mc-desc">Agar YTH og'ir oqibatlarga olib kelgan bo'lsa, ishga jinoyat huquqi bo'yicha ekspert - boshqaruvchi hamkor kirishadi va eng yuqori darajadagi himoyani ta'minlaydi.</span></a>
+                                        </div>
+                                    </div>
+
+                                    <div class="mega-panel" data-panel="jinoyat">
+                                        <div class="mega-grid">
+                                            <a href="#" class="mega-item-card"><i class="fas fa-user-tie"></i><span class="mc-title">Boshqaruvchi hamkorning yetakchi ixtisoslashuvi</span><span class="mc-desc">Jinoyat-huquqiy himoya va White-Collar Crime yo'nalishidagi asosiy amaliyot.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-gavel"></i><span class="mc-title">Jinoyat ishlari bo'yicha himoya</span><span class="mc-desc">Jinoyat sud ish yurituvining barcha bosqichlarida to'liq yuridik hamrohlik.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-briefcase"></i><span class="mc-title">Iqtisodiy va mansabdorlik jinoyatlari</span><span class="mc-desc">Korrupsiya, firibgarlik va vakolat doirasidan chetga chiqish bo'yicha ayblovlarga qarshi himoya.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-magnifying-glass-chart"></i><span class="mc-title">Komplayens va ichki tekshiruvlar</span><span class="mc-desc">Kompaniya ichidagi risklarni aniqlash uchun korporativ tekshiruvlar o'tkazish.</span></a>
+                                        </div>
+                                    </div>
+
+                                    <div class="mega-panel" data-panel="mobillik-kalit">
+                                        <div class="mega-grid">
+                                            <a href="#" class="mega-item-card"><i class="fas fa-globe"></i><span class="mc-title">Withers va Tanner De Witt amaliyotlari asosida kengaytirilgan</span><span class="mc-desc">Global mobillik va viza xizmatlari "kalit topshirish" asosida.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-passport"></i><span class="mc-title">Viza bo'yicha ko'mak</span><span class="mc-desc">Vizalarning barcha toifalarini, jumladan biznes, investitsion va ishchi vizalarni ilk bosqichdan olishgacha rasmiylashtirish.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-id-card"></i><span class="mc-title">Yashash uchun ruxsatnoma va fuqarolik</span><span class="mc-desc">O'zbekiston, Turkiya va Ozarbayjonda relokatsiya va maqomni qonuniylashtirishni to'liq qo'llab-quvvatlash.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-address-card"></i><span class="mc-title">Pasportlar va rezidentlik</span><span class="mc-desc">Ikki fuqarolik, grin-karta olish va ikkinchi pasport masalalarini hal qilish.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-chart-pie"></i><span class="mc-title">Ko'chib o'tishda soliq rejalashtirish</span><span class="mc-desc">Yashash mamlakatini o'zgartirayotgan shaxslar uchun soliq masalalari bo'yicha maslahatlar.</span></a>
+                                        </div>
+                                    </div>
+
+                                    <div class="mega-panel" data-panel="korporativ">
+                                        <div class="mega-grid">
+                                            <a href="#" class="mega-item-card"><i class="fas fa-clipboard-list"></i><span class="mc-title">Yuridik audit (Due Diligence)</span><span class="mc-desc">Investitsion risklarni baholash uchun oxirgi 3 yil hujjatlarini yig'ish va chuqur tahlil qilish.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-handshake"></i><span class="mc-title">Birlashish va qo'shib olishlar</span><span class="mc-desc">Transchegaraviy bitimlarni va qo'shma korxonalar tashkil etishni yuridik hamrohlik qilish.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-sitemap"></i><span class="mc-title">Korporativ boshqaruv</span><span class="mc-desc">Aksiyadorlar va menejment o'rtasidagi o'zaro munosabatlar tizimi, manfaatlar to'qnashuvlarini hal etish va minoritar aksiyadorlarni himoya qilish.</span></a>
+                                        </div>
+                                    </div>
+
+                                    <div class="mega-panel" data-panel="innovatsiya">
+                                        <div class="mega-grid">
+                                            <a href="#" class="mega-item-card"><i class="fas fa-star"></i><span class="mc-title">Boshqaruvchi hamkorning noyob yo'nalishi</span><span class="mc-desc">Innovatsiyalar, raqamli va kosmik huquq bo'yicha maxsus amaliyot.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-shield-virus"></i><span class="mc-title">Kiberhuquq va Digital</span><span class="mc-desc">Ma'lumotlarni himoya qilish, kiberxavfsizlik va raqamli texnologiyalarni tartibga solish.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-rocket"></i><span class="mc-title">Kosmik huquq</span><span class="mc-desc">Kosmik texnologiyalarni tartibga solish, ushbu sohadagi yurisdiksiya masalalari va xalqaro shartnomalar.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-coins"></i><span class="mc-title">Fintex va kriptovalyutalar</span><span class="mc-desc">Blokcheyn loyihalari va raqamli aktivlarni huquqiy hamrohlik qilish.</span></a>
+                                        </div>
+                                    </div>
+
+                                    <div class="mega-panel" data-panel="mamuriy">
+                                        <div class="mega-grid">
+                                            <a href="#" class="mega-item-card"><i class="fas fa-stamp"></i><span class="mc-title">Ma'muriy tartib-taomillar</span><span class="mc-desc">Litsenziyalashni, jumladan qurilish va arxitektura sohalarini yuridik hamrohlik qilish hamda davlat organlari bilan hamkorlik (GR).</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-car-burst"></i><span class="mc-title">YTH va haydovchilik huquqidan mahrum qilish bo'yicha himoya</span><span class="mc-desc">Davlat organlari (YHXX) harakatlarining protsessual auditi va sudlarda vakillik.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-truck-plane"></i><span class="mc-title">Bojxona huquqi va tashqi iqtisodiy faoliyat</span><span class="mc-desc">Tashqi savdo shartnomalarini tuzilmaviy tashkil etish va bojxona bilan nizolarni hal qilish.</span></a>
+                                        </div>
+                                    </div>
+
+                                    <div class="mega-panel" data-panel="soliq">
+                                        <div class="mega-grid">
+                                            <a href="#" class="mega-item-card"><i class="fas fa-file-invoice-dollar"></i><span class="mc-title">Soliq maslahatlari</span><span class="mc-desc">To'lovlarni optimallashtirish va moliyaviy risklarni minimallashtirish.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-building-columns"></i><span class="mc-title">Bank va moliya huquqi</span><span class="mc-desc">Kreditlash, loyiha moliyalashtirish va kapital bozorlari tartibga solinishi.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-users-gear"></i><span class="mc-title">Kadrlar ma'muriyati</span><span class="mc-desc">Mehnat munosabatlarini hujjatlashtirish, ishdan bo'shatish va nizolarda himoya.</span></a>
+                                        </div>
+                                    </div>
+
+                                    <div class="mega-panel" data-panel="private-client">
+                                        <div class="mega-grid">
+                                            <a href="#" class="mega-item-card"><i class="fas fa-people-roof"></i><span class="mc-title">Oila va meros huquqi</span><span class="mc-desc">VIP-mijozlar nizolarini hal qilish, nikoh shartnomalari va xalqaro meros masalalari.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-vault"></i><span class="mc-title">Xususiy kapitalni boshqarish</span><span class="mc-desc">Oilaviy aktivlarni saqlash uchun trastlar va fondlarni tuzilmaviy tashkil etish.</span></a>
+                                        </div>
+                                    </div>
+
+                                    <div class="mega-panel" data-panel="ip">
+                                        <div class="mega-grid">
+                                            <a href="#" class="mega-item-card"><i class="fas fa-lightbulb"></i><span class="mc-title">IPni strategik himoya qilish</span><span class="mc-desc">Tovar belgilari, patentlar, sanoat namunalari va mualliflik huquqlarini ro'yxatdan o'tkazish va himoya qilish.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-file-signature"></i><span class="mc-title">Monetizatsiya va tranzaksiyalar</span><span class="mc-desc">Litsenziya shartnomalari, franchayzing va texnologiyalarni o'tkazish bo'yicha maslahatlar.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-ban"></i><span class="mc-title">Kontrafaktga qarshi kurash</span><span class="mc-desc">Intellektual mulk huquqlari buzilishi va insofsiz raqobat masalalari bo'yicha sudlarda vakillik.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-magnifying-glass"></i><span class="mc-title">IP-audit</span><span class="mc-desc">Due Diligence doirasida intellektual mulk obyektlariga bo'lgan huquqlarni tekshirish.</span></a>
+                                        </div>
+                                    </div>
+
+                                    <div class="mega-panel" data-panel="debt">
+                                        <div class="mega-grid">
+                                            <a href="#" class="mega-item-card"><i class="fas fa-money-bill-transfer"></i><span class="mc-title">Debt Recovery</span><span class="mc-desc">Debitor qarzdorlikni professional undirish va aktivlarni qaytarish, shu jumladan murakkab ko'p yurisdiksiyali nizolarda qat'iy vakillik.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-magnifying-glass-dollar"></i><span class="mc-title">Asset Recovery</span><span class="mc-desc">O'zbekiston va xorijda qarzdorlarning mol-mulkini qidirish va xatlash.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-ship"></i><span class="mc-title">TIF doirasida undirish</span><span class="mc-desc">Xalqaro yetkazib berishlar va o'zaro hisob-kitoblar bo'yicha nizolarni tartibga solish.</span></a>
+                                        </div>
+                                    </div>
+
+                                    <div class="mega-panel" data-panel="oila">
+                                        <div class="mega-grid">
+                                            <a href="#" class="mega-item-card"><i class="fas fa-hand-holding-heart"></i><span class="mc-title">Alimentlar va ta'minot</span><span class="mc-desc">To'liq maxfiylikka rioya qilgan holda VIP-mijozlar uchun ajrim paytidagi alimentlarni undirish va moliyaviy nizolarni hal qilish.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-house-circle-check"></i><span class="mc-title">Mol-mulkni bo'lish</span><span class="mc-desc">Aktivlarni, shu jumladan turli mamlakatlarda joylashgan aktivlarni bo'lish bo'yicha murakkab jarayonlar.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-file-pen"></i><span class="mc-title">Nikoh shartnomalari</span><span class="mc-desc">Shaxsiy kapitalni himoya qilish uchun nikohdan oldingi va nikohdan keyingi kelishuvlarni ishlab chiqish.</span></a>
+                                        </div>
+                                    </div>
+
+                                    <div class="mega-panel" data-panel="global-mobillik">
+                                        <div class="mega-grid">
+                                            <a href="#" class="mega-item-card"><i class="fas fa-earth-asia"></i><span class="mc-title">O'zbekiston, Turkiya va Ozarbayjon</span><span class="mc-desc">O'zbekiston, Turkiya va Ozarbayjonga vizalar, yashash uchun ruxsatnoma, fuqarolik va relokatsiya.</span></a>
+                                            <a href="#" class="mega-item-card"><i class="fas fa-key"></i><span class="mc-title">"Kalit topshirish" asosida</span><span class="mc-desc">Global mobillik va viza xizmatlarini "kalit topshirish" asosida kompleks yuritish.</span></a>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" id="firmaModalBtn">Firma</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Ma'lumotlar
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#" id="navYangiliklar">Yangiliklar</a></li>
+                            <li><a class="dropdown-item" href="#" id="navHaqida">Haqida</a></li>
+                            <li><a class="dropdown-item" href="#" id="navHuquq">Huquq amaliyoti</a></li>
+                            <li><a class="dropdown-item" href="#" id="navFaq">Ko'p so'raladigan savollar</a></li>
+                            <li><a class="dropdown-item" href="#" id="navManbalar">Huquqiy manbalar</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Ofislar
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#" id="navOfislar">Barcha ofislar</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#industries">Tarmoqlar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#advantages">Afzalliklar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Bog'lanish</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Guvohliklar</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-contact d-none d-lg-block">
+                <a href="tel:+998901234567" class="header-contact__phone">+998 90 123 45 67</a>
+                <div class="header-contact__tag">Bepul konsultatsiya &nbsp;|&nbsp; G'alaba qozongunimizcha hech qanday to'lov yo'q</div>
+            </div>
+
+            <button class="navbar-toggler d-xl-none ms-auto"
+                    id="mobileMenuToggle"
+                    type="button"
+                    aria-controls="mobileMenu"
+                    aria-expanded="false"
+                    aria-label="Menyu"
+                    style="border-color:#333;background:transparent;padding:8px 10px;">
+                <span style="display:block;width:22px;height:2px;background:#aaa;margin-bottom:5px;"></span>
+                <span style="display:block;width:22px;height:2px;background:#aaa;margin-bottom:5px;"></span>
+                <span style="display:block;width:22px;height:2px;background:#aaa;"></span>
+            </button>
+        </div>
+
+        <div class="collapse" id="mobileMenu">
+            <div style="border-top:1px solid #222;padding:16px 0 20px;">
+                <a href="#" style="display:block;color:var(--gold);font-size:13px;font-weight:700;padding:10px 4px;text-decoration:none;border-bottom:1px solid #1e1e1e;">Shaxsiy jarohat</a>
+                <a href="#" style="display:block;color:#ccc;font-size:13px;font-weight:600;padding:10px 4px;text-decoration:none;border-bottom:1px solid #1e1e1e;">Firma</a>
+                <a href="#" style="display:block;color:#ccc;font-size:13px;font-weight:600;padding:10px 4px;text-decoration:none;border-bottom:1px solid #1e1e1e;">Ma'lumotlar</a>
+                <a href="#" style="display:block;color:#ccc;font-size:13px;font-weight:600;padding:10px 4px;text-decoration:none;border-bottom:1px solid #1e1e1e;">Ofislar</a>
+                <a href="#contact" style="display:block;color:#ccc;font-size:13px;font-weight:600;padding:10px 4px;text-decoration:none;border-bottom:1px solid #1e1e1e;">Bog'lanish</a>
+                <a href="#testimonials" style="display:block;color:#ccc;font-size:13px;font-weight:600;padding:10px 4px;text-decoration:none;">Mijozlar fikri</a>
+                <div style="margin-top:16px;padding-top:16px;border-top:1px solid #1e1e1e;">
+                    <a href="tel:2562935382" style="font-size:22px;font-weight:900;color:#fff;text-decoration:none;">(256) 293-5382</a>
+                    <p style="font-size:11px;color:var(--gold);margin-top:4px;">Bepul konsultatsiya | G'alaba qozonguncha to'lov yo'q</p>
+                </div>
+                <div class="lang-switch lang-switch--mobile" data-i18n-skip>
+                    <button type="button" class="lang-switch__btn" data-lang="uz">UZ</button>
+                    <button type="button" class="lang-switch__btn" data-lang="ru">RU</button>
+                    <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="hero" id="hero">
+    <div class="hero__bg">
+        <img src="https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=1920&q=80" alt="Supreme Court" class="hero__bg-img">
+        <div class="hero__bg-overlay"></div>
+    </div>
+
+    <!-- Title -->
+    <div class="hero__title">
+        <h1 class="hero__h1">Shaxsiy jarohatlar bo'yicha advokat</h1>
+        <p class="hero__sub">O'zbekiston Respublikasi</p>
+    </div>
+
+    <div class="hero__body">
+
+        <div class="hero__bio hero__bio--left">
+            <h2>Daria Alijonova</h2>
+            <p>Daria Alijonova O'zbekistondagi ko'zga ko'ringan hamda tinimsiz kurashadigan tajribali sud advokati.</p>
+            <a href="#" class="btn-learn"><span>Batafsil</span></a>
+        </div>
+        <div class="hero__image-wrap">
+            <img class="hero__image" src="./image/IMG_9918.JPG" alt="Daria Alijonova">
+        </div>
+    </div>
+</section>
+
+<div class="stat-strip" style="background-color:#0a0a0a;border-top:1px solid #1a1a1a;border-bottom:1px solid #1a1a1a;">
+    <div class="container-fluid px-4">
+        <div class="row g-0">
+            <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+                <div class="stat-box" style="border-right:1px solid #1a1a1a;">
+                    <div class="stat-box__num">40+</div>
+                    <div class="stat-box__divider"></div>
+                    <div class="stat-box__label">Yillik umumiy<br>tajriba</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="stat-box" style="border-right:1px solid #1a1a1a;">
+                    <div class="stat-box__num">$50M+</div>
+                    <div class="stat-box__divider"></div>
+                    <div class="stat-box__label">Mijozlar uchun<br>qaytarib olingan</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="stat-box" style="border-right:1px solid #1a1a1a;">
+                    <div class="stat-box__num">5,000+</div>
+                    <div class="stat-box__divider"></div>
+                    <div class="stat-box__label">Ko'rib chiqilgan<br>ishlar</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+                <div class="stat-box">
+                    <div class="stat-box__num">100%</div>
+                    <div class="stat-box__divider"></div>
+                    <div class="stat-box__label">G'alaba qozonmasak —<br>to'lov yo'q</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="section-darker" id="the-firm">
+    <div class="container-fluid px-4 px-lg-5">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-5" data-aos="fade-right">
+                <p class="section-tag">Daria Alijonova</p>
+                <h2 class="section-title">O'zbekiston Respublikasi huquqshunoslik bo'yicha advakat</h2>
+                <div class="gold-line"></div>
+                <p class="section-desc" style="margin-bottom:40px;">Biz o'nlab yillik sud tajribasini mijozga birinchi o'rinda turadigan yondashuv bilan birlashtiramiz. Sug'urta kompaniyalari bizning obro'imizni bilishadi va ular biz g'alaba qozonish uchun ishlarni sudga berishga tayyor ekanligimizni bilishadi.</p>
+
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="50">
+                    <div class="feature-item__icon"><i class="fas fa-gavel"></i></div>
+                    <div>
+                        <div class="feature-item__title">Agressiv sud advokatlari</div>
+                        <p class="feature-item__desc">Biz har bir ishni sudga boradigandek tayyorlaymiz — chunki aynan shu tayyorgarlik natijaga olib keladi, xoh sud zalida, xoh tashqarisida.</p>
+                    </div>
+                </div>
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-item__icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <div>
+                        <div class="feature-item__title">Agar biz yutmasak, to'lovlar yo'q</div>
+                        <p class="feature-item__desc">Agar biz siz uchun kompensatsiya undirmasak, siz hech narsa to'lamaysiz. Sizga loyiq yordamni olishda hech qanday moliyaviy xavf yo'q.</p>
+                    </div>
+                </div>
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="150">
+                    <div class="feature-item__icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <div class="feature-item__title">Mahalliy bilimlar</div>
+                        <p class="feature-item__desc">O'zbekiston Respublikasida  mahalliy sudlar, sudyalar va sug'urta bo'yicha mutaxassislarni tushunishimizni anglatadi - bu sizga haqiqiy ustunlik beradi.</p>
+                    </div>
+                </div>
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-item__icon"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <div class="feature-item__title">To'g'ridan-to'g'ri advokatga kirish</div>
+                        <p class="feature-item__desc">Siz to'g'ridan-to'g'ri Joel va Tom bilan ishlaysiz — ishni yuridik yordamchilarga topshirib qo'ymaysiz. Sizning ishingiz munosib shaxsiy e'tiborga sazovor bo'ladi.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7" data-aos="fade-left">
+                <div class="firm-form-box" style="padding:48px 44px;position:relative;overflow:hidden;">
+                    <!-- Gold corner accent -->
+                    <div style="position:absolute;top:0;left:0;width:80px;height:4px;background:var(--gold);"></div>
+                    <div style="position:absolute;top:0;left:0;width:4px;height:80px;background:var(--gold);"></div>
+
+                    <p class="section-tag" style="margin-bottom:8px;">Bepul konsultatsiya</p>
+                    <h3 style="font-family:'Playfair Display',serif;font-size:28px;color:var(--white);margin-bottom:18px;">Ishingiz haqida aytib bering</h3>
+                    <p style="font-size:14px;color:#888;line-height:1.7;margin-bottom:32px;">Bugun bepul va majburiyatsiz ish baholashga murojaat qiling. Hech qanday xavf yo'q, va siz katta tovonga haqli bo'lishingiz mumkin.</p>
+
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <label class="form-label">Ismi</label>
+                            <input type="text" class="form-control" placeholder="Ism...">
+                        </div>
+                        <div class="col-sm-6">
+                            <label class="form-label">Familyasi</label>
+                            <input type="text" class="form-control" placeholder="Familya...">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Telefon raqami</label>
+                            <input type="tel" class="form-control" placeholder="+998 90 123 45 67">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Yo'nalish turlarini tanlang...</label>
+                            <select class="form-select">
+                                <option value="" disabled selected>Yo'nalish turi</option>
+                                <option>Nohaq o'lim</option>
+                                <option>Ishchi kompensatsiyasi</option>
+                                <option>Boshqa</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <button class="btn-submit" type="submit">Bepul konsultatsiyamni oling</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-darker" id="team">
+    <div class="container-fluid px-4 px-lg-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <p class="section-tag">Bizning jamoamiz</p>
+            <h2 class="section-title">Milliy elita va xalqaro ekspertlar kengashi</h2>
+            <div class="gold-line gold-line--center"></div>
+            <p class="section-desc mx-auto">Bizning jamoamiz — ikki kuchli funksiyaning sinergiyasi: O'zbekistonning eng kuchli advokatlari va xalqaro hamkorlar ekspertizasi.</p>
+        </div>
+
+        <!-- Bizning Jamoamiz — konsepsiya bloki -->
+        <div class="tc-concept" data-aos="fade-up">
+            <div class="tc-concept__halo"></div>
+
+            <div class="tc-concept__head">
+                <span class="tc-concept__eyebrow"><i class="fas fa-gem"></i> Bizning Jamoamiz</span>
+                <h2 class="tc-concept__title">Ikki kuchning <span>sinergiyasi</span></h2>
+                <p class="tc-concept__lead">Bizning jamoamiz — ikki kuchli funksiyaning sinergiyasidir.</p>
+            </div>
+
+            <div class="tc-pillars">
+                <div class="tc-pillar">
+                    <div class="tc-pillar__num">01</div>
+                    <div class="tc-pillar__icon"><i class="fas fa-landmark"></i></div>
+                    <div class="tc-pillar__flags">
+                        <span class="tc-flag tc-flag--uz" title="O'zbekiston"></span>
+                    </div>
+                    <h3 class="tc-pillar__title">Milliy elita</h3>
+                    <p class="tc-pillar__desc">O'zbekistonning benuqson obro'ga va mahalliy o'ziga xoslikni chuqur bilishga ega eng yaxshi advokatlari.</p>
+                </div>
+
+                <div class="tc-synergy"><i class="fas fa-plus"></i></div>
+
+                <div class="tc-pillar tc-pillar--intl">
+                    <div class="tc-pillar__num">02</div>
+                    <div class="tc-pillar__icon"><i class="fas fa-globe-asia"></i></div>
+                    <div class="tc-pillar__flags">
+                        <span class="tc-flag tc-flag--tr" title="Turkiya"></span>
+                        <span class="tc-flag tc-flag--az" title="Ozarbayjon"></span>
+                    </div>
+                    <h3 class="tc-pillar__title">Xalqaro ekspertlar kengashi</h3>
+                    <p class="tc-pillar__desc">Turkiya va Ozarbayjonning yetakchi yuridik kompaniyalari mijozlarimiz manfaatlarini global himoya qilish uchun platformamizga integratsiya qilingan.</p>
+                </div>
+            </div>
+
+            <div class="tc-vision">
+                <i class="fas fa-rocket tc-vision__icon"></i>
+                <p class="tc-vision__text">Biz har bir yuqori darajadagi advokat o'z portfoliosini joylashtirishga intiladigan muhit yaratamiz; bu sifat belgisi va oliy yuridik ligaga mansublikni anglatadi.</p>
+            </div>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                <div class="team-card team-card--clickable" id="dariaCard" role="button" tabindex="0" title="Profilni ko'rish">
+                    <div class="team-card__img-wrap">
+                        <img src="./image/IMG_9952.JPG" alt="Daria Alijonova" class="team-card__img">
+                        <div class="team-card__overlay">
+                            <div class="team-card__social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-card__badge">
+                            <i class="fas fa-star"></i> Asoschi
+                        </div>
+                    </div>
+                    <div class="team-card__info">
+                        <div class="team-card__name">Daria Alijonova</div>
+                        <div class="team-card__pos">Jinoyat ishlari bo'yicha advokat | Boshqaruvchi partner</div>
+                        <div class="team-card__exp">
+                            <i class="fas fa-award"></i> 11+ yil tajriba
+                        </div>
+                        <span class="lp-cardhint">Profilni ko'rish <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================= INDUSTRIES / TARMOQLAR ============================= -->
+<section class="section-dark" id="industries">
+    <div class="container-fluid px-4 px-lg-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <p class="section-tag">Sohaviy ekspertiza</p>
+            <h2 class="section-title">Tarmoqlar</h2>
+            <div class="gold-line gold-line--center"></div>
+            <p class="section-desc mx-auto">Iqtisodiyotning turli sektorlaridagi biznes jarayonlarini chuqur tushunishni namoyon etuvchi sohaviy ekspertiza.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
+                <div class="practice-card">
+                    <i class="fas fa-bolt practice-card__icon"></i>
+                    <h3 class="practice-card__title">Energetika va tabiiy resurslar</h3>
+                    <p class="practice-card__desc">Neft, gaz, konchilik sanoati va qayta tiklanuvchi energiya manbalari.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="practice-card">
+                    <i class="fas fa-building practice-card__icon"></i>
+                    <h3 class="practice-card__title">Qurilish va ko'chmas mulk</h3>
+                    <p class="practice-card__desc">Arxitektura, development va tijorat ko'chmas mulkini boshqarish.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+                <div class="practice-card">
+                    <i class="fas fa-microchip practice-card__icon"></i>
+                    <h3 class="practice-card__title">Texnologiyalar, Media va Telekom (TMT)</h3>
+                    <p class="practice-card__desc">IT-industriya, sun'iy intellekt, ijtimoiy media va kibersport.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
+                <div class="practice-card">
+                    <i class="fas fa-pills practice-card__icon"></i>
+                    <h3 class="practice-card__title">Farmatsevtika va sog'liqni saqlash (Life Sciences)</h3>
+                    <p class="practice-card__desc">Dori vositalari, tibbiy buyumlar va biotexnologiyalar bozorlarini huquqiy tartibga solish.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="practice-card">
+                    <i class="fas fa-landmark practice-card__icon"></i>
+                    <h3 class="practice-card__title">Bank sektori va investitsiyalar</h3>
+                    <p class="practice-card__desc">Raqamli moliya, Private Equity va venchur kapital.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+                <div class="practice-card">
+                    <i class="fas fa-rocket practice-card__icon"></i>
+                    <h3 class="practice-card__title">Transport, logistika va kosmos</h3>
+                    <p class="practice-card__desc">Aviatsiya, dengiz huquqi va kosmik dasturlar.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
+                <div class="practice-card">
+                    <i class="fas fa-bag-shopping practice-card__icon"></i>
+                    <h3 class="practice-card__title">Iste'mol tovarlari va riteyl</h3>
+                    <p class="practice-card__desc">Chakana savdo, moda (Fashion) va lyuks brendlar.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="practice-card">
+                    <i class="fas fa-palette practice-card__icon"></i>
+                    <h3 class="practice-card__title">San'at va madaniyat</h3>
+                    <p class="practice-card__desc">San'at ashyolari bilan bog'liq bitimlarni yuridik kuzatib borish va madaniy institutlar manfaatlarini ifodalash.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+                <div class="practice-card">
+                    <i class="fas fa-wheat-awn practice-card__icon"></i>
+                    <h3 class="practice-card__title">Agrobiznes va oziq-ovqat sanoati</h3>
+                    <p class="practice-card__desc">Oziq-ovqat xavfsizligi, qishloq xo'jaligi mahsulotlari eksporti va agrotexnologiyalar.</p>
+                </div>
+            </div>
+            <div class="col-12" data-aos="fade-up" data-aos-delay="200">
+                <div class="practice-card">
+                    <i class="fas fa-layer-group practice-card__icon"></i>
+                    <h3 class="practice-card__title">Sayt uchun qarash</h3>
+                    <p class="practice-card__desc">Bunday batafsil bo'linish kompaniyangizni xalqaro gigantlar bilan bir qatorga qo'yadi va mijozning barcha ehtiyojlarini — suddagi himoyadan oilani relokatsiya qilish va kosmik sun'iy yo'ldoshni uchirishgacha — qoplashingizni ko'rsatadi.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================= ADVANTAGES / AFZALLIKLAR ============================= -->
+<section class="section-darker" id="advantages">
+    <div class="container-fluid px-4 px-lg-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <p class="section-tag">Nega aynan bizni tanlashadi</p>
+            <h2 class="section-title">Bizning afzalliklarimiz</h2>
+            <div class="gold-line gold-line--center"></div>
+            <p class="section-desc mx-auto">Suddagi himoyadan relokatsiya va yuqori texnologiyali loyihalargacha mijozning barcha ehtiyojlarini qoplaydigan noyob ustunliklar.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="50">
+                <div class="practice-card">
+                    <i class="fas fa-scale-balanced practice-card__icon"></i>
+                    <h3 class="practice-card__title">Sud vertikali</h3>
+                    <p class="practice-card__desc">Adolat tizimining ishini "ichkaridan" tushunish.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="practice-card">
+                    <i class="fas fa-bridge practice-card__icon"></i>
+                    <h3 class="practice-card__title">Turkiy ko'prik</h3>
+                    <p class="practice-card__desc">O'zbekiston, Turkiya va Ozarbayjon yurisdiksiyalarining noyob integratsiyasi.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="150">
+                <div class="practice-card">
+                    <i class="fas fa-language practice-card__icon"></i>
+                    <h3 class="practice-card__title">Ko'p tillilik tamoyili</h3>
+                    <p class="practice-card__desc">O'zbek, rus, ingliz va turk tillarida konsultatsiyalar.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="practice-card">
+                    <i class="fas fa-shield-halved practice-card__icon"></i>
+                    <h3 class="practice-card__title">Maxfiylik</h3>
+                    <p class="practice-card__desc">Yopiq hamjamiyat formati ma'lumotlar xavfsizligini elita Shveytsariya bankchiligi darajasida kafolatlaydi.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-dark" id="testimonials">
+    <div class="container-fluid px-4 px-lg-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <p class="section-tag">Mijozlar fikrlari</p>
+            <h2 class="section-title">Mijozlarimiz nima deydi</h2>
+            <div class="gold-line gold-line--center"></div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">Tom McCutcheon nohaq o'lim ishimni ajoyib mehribonlik va professionallik bilan olib bordi. U hayotimizning eng og'ir davrida oilamga g'amxo'rlik qilindi deb ishonch hosil qildi.</p>
+                    <div class="testimonial-author">Robert T.</div>
+                    <div class="testimonial-location">Decatur, Alabama</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact-section" id="contact">
+    <div class="container-fluid px-4 px-lg-5">
+        <div class="row g-0">
+            <div class="col-lg-7" data-aos="fade-right">
+                <div class="contact-form">
+                    <p class="section-tag">Biz bilan bog'laning</p>
+                    <h2 class="section-title" style="font-size:clamp(26px,3vw,38px);margin-bottom:10px;">Bepul ish ko'rib chiqishni belgilang</h2>
+                    <div class="gold-line"></div>
+                    <p style="font-size:14px;color:#888;margin-bottom:30px;line-height:1.7;">Quyidagi shaklni to'ldiring, jamoamiz a'zosi 24 soat ichida siz bilan bog'lanadi. Barcha konsultatsiyalar 100% bepul va maxfiy.</p>
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <label class="form-label">Ism *</label>
+                            <input type="text" class="form-control" placeholder="Ism">
+                        </div>
+                        <div class="col-sm-6">
+                            <label class="form-label">Familya *</label>
+                            <input type="text" class="form-control" placeholder="Familya">
+                        </div>
+                        <div class="col-sm-6">
+                            <label class="form-label">Telefon raqami *</label>
+                            <input type="tel" class="form-control" placeholder="+998 90 123 45 67">
+                        </div>
+                        <div class="col-sm-6">
+                            <label class="form-label">Elektron pochta manzili</label>
+                            <input type="email" class="form-control" placeholder="siz@email.com">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Ish turi *</label>
+                            <select class="form-select">
+                                <option value="" disabled selected>Ish turini tanlang...</option>
+                                <option>Nohaq o'lim</option>
+                                <option>Ishchi kompensatsiyasi</option>
+                                <option>Boshqa</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Ishingizni tasvirlab bering</label>
+                            <textarea class="form-control" rows="4" placeholder="Nima sodir bo'lgani va qachon bo'lgani haqida qisqacha yozing..."></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button class="btn-submit" type="submit">Bepul konsultatsiya so'rovini yuboring</button>
+                        </div>
+                        <div class="col-12">
+                            <p style="font-size:11px;color:#555;text-align:center;margin-top:8px;">Ushbu shaklni yuborish orqali siz Maxfiylik siyosatimizga rozilik bildirasiz. Bu shakl advokat-mijoz munosabatini yaratmaydi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5" data-aos="fade-left">
+                <div class="contact-info">
+                    <p class="section-tag">Bizning ofislarimiz</p>
+                    <h3 style="font-family:'Playfair Display',serif;font-size:26px;color:var(--white);margin-bottom:8px;">Joylashuvi</h3>
+                    <div class="gold-line" style="margin-bottom:32px;"></div>
+
+                    <div class="contact-info__item">
+                        <div class="contact-info__icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <div class="contact-info__label">Telefon</div>
+                            <div class="contact-info__value"><a href="tel:2562935382">+998901234567</a></div>
+                        </div>
+                    </div>
+                    <div class="contact-info__item">
+                        <div class="contact-info__icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <div class="contact-info__label">Daria Alijonova ofisi</div>
+                            <div class="contact-info__value">Toshkent shahri<br>Suite 900, Huntsville, AL 35801</div>
+                        </div>
+                    </div>
+                    <div class="contact-info__item">
+                        <div class="contact-info__icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <div class="contact-info__label">Decatur ofisi</div>
+                            <div class="contact-info__value">315 Johnston Street SE<br>Decatur, AL 35601</div>
+                        </div>
+                    </div>
+                    <div class="contact-info__item">
+                        <div class="contact-info__icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <div class="contact-info__label">Ish vaqti</div>
+                            <div class="contact-info__value">Dushanba – Juma: 08:00 – 18:00<br>Dam olish kunlari: Oldindan kelishuv asosida<br><em style="color:var(--gold);font-size:12px;">24/7 favqulodda liniya mavjud</em></div>
+                        </div>
+                    </div>
+
+                    <!-- Gold CTA Box -->
+                    <div style="background:linear-gradient(135deg,rgba(201,168,76,0.12),rgba(201,168,76,0.05));border:1px solid rgba(201,168,76,0.2);padding:28px;margin-top:10px;text-align:center;">
+                        <div style="font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;">24/7 mavjud</div>
+                        <a href="tel:2562935382" style="display:block;font-size:28px;font-weight:900;color:var(--white);text-decoration:none;margin-bottom:6px;">+998901234567</a>
+                        <p style="font-size:12px;color:#888;margin:0;">Bepul konsultatsiya · G'alaba qozonguncha to'lov yo'q</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Asoschisi modal overlay -->
+<div class="founder-overlay" id="founderOverlay"></div>
+
+<!-- Asoschisi modal -->
+<div class="founder-page" id="founderPage">
+    <div class="founder-page__header">
+        <div class="founder-page__header-left">
+            <button class="founder-page__back" id="founderPageBack">
+                <i class="fas fa-arrow-left"></i> Orqaga
+            </button>
+            <div class="founder-page__topline">Firma asoschisi</div>
+        </div>
+        <button class="founder-page__close" id="founderPageClose">&times;</button>
+    </div>
+
+    <div class="founder-page__content">
+
+        <!-- Gallery bloki -->
+        <div class="founder-gallery">
+            <div class="founder-gallery__main">
+                <img id="founderMainImg" src="./image/lawyer.jpg" alt="Daria Alijonova">
+                <div class="founder-gallery__name-overlay">
+                    <span class="founder-gallery__name">Daria Alijonova</span>
+                    <span class="founder-gallery__role">Bosh advokat &amp; Firma asoschisi</span>
+                </div>
+            </div>
+            <div class="founder-gallery__thumbs">
+                <div class="founder-thumb active" data-src="./image/lawyer.jpg">
+                    <img src="./image/lawyer.jpg" alt="Rasm 1">
+                </div>
+                <div class="founder-thumb" data-src="./image/lawyer.jpg">
+                    <img src="./image/lawyer.jpg" alt="Rasm 2">
+                </div>
+                <div class="founder-thumb" data-src="./image/lawyer.jpg">
+                    <img src="./image/lawyer.jpg" alt="Rasm 3">
+                </div>
+            </div>
+        </div>
+
+        <!-- Bio bloki -->
+        <div class="founder-bio">
+
+            <div class="founder-quote">
+                <i class="fas fa-quote-left founder-quote__icon"></i>
+                <p>"Huquq chegaralarni bilmaydi — u yo'q joyda ko'priklar quradi".</p>
+                <span>— Daria Alijonova</span>
+            </div>
+
+            <div class="founder-sections">
+
+                <div class="founder-block">
+                    <div class="founder-block__head">
+                        <i class="fas fa-user-tie"></i>
+                        <h3>Boshqaruvchi partner</h3>
+                    </div>
+                    <div class="founder-timeline">
+                        <div class="ftl-item">
+                            <div class="ftl-year">01</div>
+                            <div class="ftl-dot"></div>
+                            <div class="ftl-info">
+                                <strong>Dariya Alijonova</strong>
+                                <span>Jinoyat ishlari bo'yicha advokat | Boshqaruvchi partner | Xalqaro darajadagi ekspert</span>
+                            </div>
+                        </div>
+                        <div class="ftl-item">
+                            <div class="ftl-year">02</div>
+                            <div class="ftl-dot"></div>
+                            <div class="ftl-info">
+                                <strong>11 yildan ortiq tajriba</strong>
+                                <span>Yurisprudensiyada 11 yildan ortiq tajribaga ega yuqori malakali advokat</span>
+                            </div>
+                        </div>
+                        <div class="ftl-item">
+                            <div class="ftl-year">03</div>
+                            <div class="ftl-dot"></div>
+                            <div class="ftl-info">
+                                <strong>Ekspertlik va shaxsiy brend</strong>
+                                <span>Yetakchi firmalar formatida shaxsiy brendni ekspertlikning aniq ko'rsatkichlari bilan uyg'unlashtiradi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="founder-block">
+                    <div class="founder-block__head">
+                        <i class="fas fa-star"></i>
+                        <h3>Asosiy kompetensiyalar</h3>
+                    </div>
+                    <ul class="founder-list">
+                        <li><i class="fas fa-check-circle"></i> Sud tizimidagi fundamental tajriba: jinoyat sudlov ishlarini yuritish sohasida mas'ul lavozimlar va jarayonlarga "rentgen" nigohi bilan qarash imkoniyati.</li>
+                        <li><i class="fas fa-check-circle"></i> Kelajak ixtisoslashuvi: kosmik huquq, kiberxavfsizlik va xalqaro raqamli huquq bo'yicha Markaziy Osiyodagi kam sonli ekspertlardan biri.</li>
+                        <li><i class="fas fa-check-circle"></i> Xalqaro arbiter: O'zbekiston va xorijiy yurisdiksiyalar o'rtasida huquqiy aloqalarni yo'lga qo'yishga ixtisoslashgan.</li>
+                    </ul>
+                </div>
+
+                <div class="founder-stats">
+                    <div class="founder-stat">
+                        <div class="founder-stat__num">11+</div>
+                        <div class="founder-stat__label">Yil tajriba</div>
+                    </div>
+                    <div class="founder-stat">
+                        <div class="founder-stat__num">3</div>
+                        <div class="founder-stat__label">Asosiy kompetensiya</div>
+                    </div>
+                    <div class="founder-stat">
+                        <div class="founder-stat__num">Digital</div>
+                        <div class="founder-stat__label">Xalqaro raqamli huquq</div>
+                    </div>
+                    <div class="founder-stat">
+                        <div class="founder-stat__num">Arbiter</div>
+                        <div class="founder-stat__label">Xalqaro aloqalar</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>    </div>
+</div>
+
+<!-- Firma Modal -->
+<div class="firma-overlay" id="firmaOverlay"></div>
+<div class="firma-modal" id="firmaModal" role="dialog" aria-modal="true">
+    <button class="firma-modal__close" id="firmaModalClose" aria-label="Yopish">&times;</button>
+    <div class="firma-modal__body">
+
+        <!-- Chap: Firma haqida ma'lumot -->
+        <div class="firma-modal__info">
+            <p class="section-tag" style="margin-bottom:10px;">Biz haqimizda / Firmamiz</p>
+            <h2 class="firma-modal__title">Yopiq xalqaro <span>advokatlar hamjamiyati</span></h2>
+            <div class="gold-line" style="margin-bottom:24px;"></div>
+
+            <p class="firma-modal__lead">Biz — O'zbekiston Respublikasi va xalqaro hamkorlarning eng obro'li, yuqori haq to'lanadigan va malakali mutaxassislarini birlashtiruvchi yopiq xalqaro advokatlar hamjamiyatimiz.</p>
+
+            <div class="firma-modal__philos">
+                <p class="firma-philos__head">Bizning falsafamiz</p>
+                <p>Biz an'anaviy yuridik firma modelidan voz kechdik. Bizning tuzilma — bu ekspertlar kollegiyasi bo'lib, unda har bir loyiha faqat partnerlar tomonidan kuzatib boriladi.</p>
+                <p>Biz vazifalarni kichik xodimlarga topshirmasdan, tijorat jihatidan ahamiyatli maslahatlarni bevosita amaliyot rahbarlaridan olishingizni kafolatlaymiz.</p>
+                <p>O'zbekistonda mustaqil kuch sifatida biz keng xalqaro qamrovga egamiz. International Desks, shu jumladan Turkiya va Ozarbayjon, har qanday murakkablikdagi transchegaraviy bitimlar va nizolarda yagona jamoa sifatida ishlash imkonini beradi.</p>
+            </div>
+
+            <div class="firma-modal__facts">
+                <div class="firma-fact">
+                    <i class="fas fa-award"></i>
+                    <div>
+                        <strong>Yopiq xalqaro hamjamiyat</strong>
+                        <span>O'zbekistonning eng obro'li advokatlari va xorijiy hamkorlar</span>
+                    </div>
+                </div>
+                <div class="firma-fact">
+                    <i class="fas fa-users"></i>
+                    <div>
+                        <strong>Partnerlar tomonidan yuritiladi</strong>
+                        <span>Har bir loyiha bevosita amaliyot rahbarlari nazoratida</span>
+                    </div>
+                </div>
+                <div class="firma-fact">
+                    <i class="fas fa-balance-scale"></i>
+                    <div>
+                        <strong>International Desks</strong>
+                        <span>Turkiya va Ozarbayjon bilan integratsiyalashgan xalqaro qamrov</span>
+                    </div>
+                </div>
+                <div class="firma-fact">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong>Benuqson obro' va maxfiylik</strong>
+                        <span>Professional etika va qat'iy maxfiylikka asoslangan yondashuv</span>
+                    </div>
+                </div>
+            </div>
+
+            <button class="firma-modal__cta" id="firmaCtaBtn">Batafsil <i class="fas fa-arrow-right"></i></button>
+        </div>
+        <!-- O'ng: Asoschining rasmi -->
+        <div class="firma-modal__photo">
+            <div class="firma-modal__photo-wrap">
+                <img src="./image/lawyer.jpg" alt="Daria Alijonova — Firma asoschisi">
+                <div class="firma-modal__photo-badge">
+                    <span class="firma-modal__photo-name">Daria Alijonova</span>
+                    <span class="firma-modal__photo-role">Firma asoschisi &amp; Bosh advokat</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer class="site-footer">
+    <div class="container-fluid px-4 px-lg-5">
+        <div class="row g-5">
+            <div class="col-lg-4" data-aos="fade-up">
+                <div class="footer-brand-name">Daria Alijonova</div>
+                <div class="footer-brand-sub">— Huquqshunoslik bo'yicha advokatlar —</div>
+                <p class="footer-desc">O'n yillar davomida Shimoliy Alabama bo'ylab jabrlanuvchilarga xizmat qilamiz. Siz munosib kompensatsiya olishingiz uchun tinimsiz kurashemiz.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-google"></i></a>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-2" data-aos="fade-up" data-aos-delay="80">
+                <div class="footer-heading">Amaliyot sohalari</div>
+                <ul class="footer-links">
+                    <li><a href="#">Nohaq o'lim</a></li>
+                    <li><a href="#">Ishchi kompensatsiyasi</a></li>
+                </ul>
+            </div>
+            <div class="col-sm-6 col-lg-2" data-aos="fade-up" data-aos-delay="160">
+                <div class="footer-heading">Firma</div>
+                <ul class="footer-links">
+                    <li><a href="#">Biz haqimizda</a></li>
+                    <li><a href="#">Joel Hamner</a></li>
+                    <li><a href="#">Tom McCutcheon</a></li>
+                    <li><a href="#">Ish natijalari</a></li>
+                    <li><a href="#">Mijozlar fikri</a></li>
+                    <li><a href="#">Jangchilar uchun vasiyatnomalar</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="240">
+                <div class="footer-heading">Bog'lanish</div>
+                <p style="font-size:13.5px;color:#555;line-height:1.75;margin-bottom:10px;"><i class="fas fa-phone-alt" style="color:var(--gold-dim);margin-right:8px;"></i><a href="tel:2562935382" style="color:#666;text-decoration:none;">(256) 293-5382</a></p>
+                <p style="font-size:13.5px;color:#555;line-height:1.75;margin-bottom:10px;"><i class="fas fa-map-marker-alt" style="color:var(--gold-dim);margin-right:8px;"></i>200 Clinton Ave W, Suite 900<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Huntsville, AL 35801</p>
+                <p style="font-size:13.5px;color:#555;line-height:1.75;"><i class="fas fa-map-marker-alt" style="color:var(--gold-dim);margin-right:8px;"></i>315 Johnston Street SE<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Decatur, AL 35601</p>
+                <div style="margin-top:20px;padding:16px;background:rgba(201,168,76,0.07);border:1px solid rgba(201,168,76,0.15);">
+                    <p style="font-size:11px;font-weight:700;color:var(--gold);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px;">Bepul konsultatsiya</p>
+                    <p style="font-size:12px;color:#666;margin:0;">Ishingizni yutmasak — to'lov yo'q.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <p>© 2026 yil Daria Alijonova, Huquqshunoslik bo'yicha advokat. Barcha huquqlar himoyalangan. &nbsp;·&nbsp;
+                        <a href="#">Maxfiylik siyosati</a> &nbsp;·&nbsp;
+                        <a href="#">Mas'uliyat rad etish</a> &nbsp;·&nbsp;
+                        <a href="#">Sayt xaritasi</a>
+                    </p>
+                    <p style="margin-top:6px;font-size:11px;color:#333;line-height:1.6;">Ushbu veb-saytdagi ma'lumotlar faqat umumiy ma'lumot maqsadida berilgan. Bu saytdagi hech narsa biron-bir alohida ish yoki holat uchun huquqiy maslahat sifatida qabul qilinmasligi kerak. Bu ma'lumot advokat-mijoz munosabatini yaratishga mo'ljallanmagan va uni qabul qilish yoki ko'rish bunday munosabatni tashkil etmaydi.</p>
+                </div>
+                <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                    <a href="tel:2562935382" style="font-size:18px;font-weight:900;color:#444;text-decoration:none;">+998 90 123 45 67</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<button class="a11y-btn" aria-label="Accessibility Options" title="Accessibility Options">
+    <i class="fas fa-universal-access"></i>
+</button>
+
+<!-- ═══════════════════════════════════════
+     YANGILIKLAR SAHIFASI
+═══════════════════════════════════════ -->
+<div class="info-modal" id="yangilikModal">
+    <div class="info-modal__header">
+        <div class="info-modal__header-left">
+            <button class="info-modal__back" id="yangilikClose"><i class="fas fa-arrow-left"></i> Orqaga</button>
+            <span class="info-modal__label">Yangiliklar</span>
+        </div>
+    </div>
+    <div class="info-modal__body">
+
+        <div class="yangilik-container">
+
+            <!-- Featured xabar -->
+            <div class="yangilik-featured" data-aos="fade-up">
+                <div class="yangilik-featured__img">
+                    <img src="./image/lawyer.jpg" alt="Yangilik">
+                    <div class="yangilik-featured__overlay">
+                        <span class="yangilik-tag yangilik-tag--red">So'nggi yangilik</span>
+                    </div>
+                </div>
+                <div class="yangilik-featured__content">
+                    <div class="yangilik-meta">
+                        <span><i class="fas fa-calendar-alt"></i> 28 mart 2025</span>
+                        <span><i class="fas fa-folder"></i> Fuqarolik huquqi</span>
+                    </div>
+                    <h2 class="yangilik-featured__title">O'zbekistonda huquqiy islohotlar: advokatura yangi bosqichga</h2>
+                    <p class="yangilik-featured__desc">2025-yilda O'zbekiston Respublikasida advokatlik faoliyatini tartibga soluvchi yangi qonun loyihasi muhokamaga qo'yildi. Ushbu islohot advokat-mijoz munosabatlarini tubdan o'zgartirishi kutilmoqda.</p>
+                    <a href="#" class="yangilik-btn">Batafsil o'qish <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Kategoriyalar -->
+            <div class="yangilik-filter">
+                <button class="yangilik-filter__btn active" data-filter="all">Barchasi</button>
+                <button class="yangilik-filter__btn" data-filter="fuqaro">Fuqarolik huquqi</button>
+                <button class="yangilik-filter__btn" data-filter="jarohat">Shaxsiy jarohat</button>
+                <button class="yangilik-filter__btn" data-filter="sud">Sud amaliyoti</button>
+                <button class="yangilik-filter__btn" data-filter="islohot">Islohotlar</button>
+            </div>
+
+            <!-- Yangiliklar grid -->
+            <div class="yangilik-grid">
+
+                <article class="yangilik-card" data-category="jarohat">
+                    <div class="yangilik-card__img">
+                        <img src="./image/lawyer.jpg" alt="">
+                        <span class="yangilik-tag yangilik-tag--gold">Shaxsiy jarohat</span>
+                    </div>
+                    <div class="yangilik-card__content">
+                        <div class="yangilik-meta"><i class="fas fa-calendar-alt"></i> 15 mart 2025</div>
+                        <h3 class="yangilik-card__title">Avtohalokat jabrlanuvchilariga kompensatsiya miqdori oshirildi</h3>
+                        <p class="yangilik-card__desc">Yangi tartibga ko'ra jabrlanuvchilarga to'lanadigan eng kam kompensatsiya miqdori 40 foizga oshirildi.</p>
+                        <a href="#" class="yangilik-card__link">O'qish <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="yangilik-card" data-category="sud">
+                    <div class="yangilik-card__img">
+                        <img src="./image/lawyer.jpg" alt="">
+                        <span class="yangilik-tag yangilik-tag--blue">Sud amaliyoti</span>
+                    </div>
+                    <div class="yangilik-card__content">
+                        <div class="yangilik-meta"><i class="fas fa-calendar-alt"></i> 10 mart 2025</div>
+                        <h3 class="yangilik-card__title">Oliy sud: sug'urta kompaniyalari da'vo muddatini uzaytirdi</h3>
+                        <p class="yangilik-card__desc">Oliy sud qarori bilan sug'urta da'volarini ko'rib chiqish muddati 30 kundan 60 kunga uzaytirildi.</p>
+                        <a href="#" class="yangilik-card__link">O'qish <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="yangilik-card" data-category="islohot">
+                    <div class="yangilik-card__img">
+                        <img src="./image/lawyer.jpg" alt="">
+                        <span class="yangilik-tag yangilik-tag--green">Islohotlar</span>
+                    </div>
+                    <div class="yangilik-card__content">
+                        <div class="yangilik-meta"><i class="fas fa-calendar-alt"></i> 5 mart 2025</div>
+                        <h3 class="yangilik-card__title">Advokatura qonuniga yangi o'zgartishlar kiritildi</h3>
+                        <p class="yangilik-card__desc">Advokatlik litsenziyasini olish tartibi soddalashtirildi va raqamli platforma orqali arizalar qabul qilina boshlandi.</p>
+                        <a href="#" class="yangilik-card__link">O'qish <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="yangilik-card" data-category="fuqaro">
+                    <div class="yangilik-card__img">
+                        <img src="./image/lawyer.jpg" alt="">
+                        <span class="yangilik-tag yangilik-tag--purple">Fuqarolik huquqi</span>
+                    </div>
+                    <div class="yangilik-card__content">
+                        <div class="yangilik-meta"><i class="fas fa-calendar-alt"></i> 28 fev 2025</div>
+                        <h3 class="yangilik-card__title">Uy-joy nizolarida yangi hal etish mexanizmi joriy etildi</h3>
+                        <p class="yangilik-card__desc">Fuqarolik kodeksiga kiritilgan o'zgartishlar uy-joy nizolarini suddan tashqari hal etish imkonini beradi.</p>
+                        <a href="#" class="yangilik-card__link">O'qish <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="yangilik-card" data-category="jarohat">
+                    <div class="yangilik-card__img">
+                        <img src="./image/lawyer.jpg" alt="">
+                        <span class="yangilik-tag yangilik-tag--gold">Shaxsiy jarohat</span>
+                    </div>
+                    <div class="yangilik-card__content">
+                        <div class="yangilik-meta"><i class="fas fa-calendar-alt"></i> 20 fev 2025</div>
+                        <h3 class="yangilik-card__title">Ish joyi xavfsizligi: yangi standartlar tasdiqlandi</h3>
+                        <p class="yangilik-card__desc">Mehnat vazirligi ish joylarida xavfsizlikni ta'minlash bo'yicha 45 ta yangi standartni tasdiqladi.</p>
+                        <a href="#" class="yangilik-card__link">O'qish <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="yangilik-card" data-category="sud">
+                    <div class="yangilik-card__img">
+                        <img src="./image/lawyer.jpg" alt="">
+                        <span class="yangilik-tag yangilik-tag--blue">Sud amaliyoti</span>
+                    </div>
+                    <div class="yangilik-card__content">
+                        <div class="yangilik-meta"><i class="fas fa-calendar-alt"></i> 12 fev 2025</div>
+                        <h3 class="yangilik-card__title">Elektron sud tizimi butun O'zbekistonga joriy etildi</h3>
+                        <p class="yangilik-card__desc">Onlayn sud majlislari va raqamli hujjatlar aylanmasi endi barcha viloyat sudlarida qo'llanilmoqda.</p>
+                        <a href="#" class="yangilik-card__link">O'qish <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     HAQIDA SAHIFASI
+═══════════════════════════════════════ -->
+<div class="info-modal" id="haqidaModal">
+    <div class="info-modal__header">
+        <div class="info-modal__header-left">
+            <button class="info-modal__back" id="haqidaClose"><i class="fas fa-arrow-left"></i> Orqaga</button>
+            <span class="info-modal__label">Biz haqimizda / Firmamiz</span>
+        </div>
+    </div>
+    <div class="info-modal__body">
+
+        <div class="haqida-container">
+
+            <div class="haqida-hero">
+                <div class="haqida-hero__text">
+                    <span class="haqida-hero__tag">Yopiq xalqaro hamjamiyat</span>
+                    <h1 class="haqida-hero__title">Biz haqimizda<br><span>Firmamiz</span></h1>
+                    <p class="haqida-hero__sub">Biz — O'zbekiston Respublikasi va xalqaro hamkorlarning eng obro'li, yuqori haq to'lanadigan va malakali mutaxassislarini birlashtiruvchi yopiq xalqaro advokatlar hamjamiyatimiz.</p>
+                </div>
+                <div class="haqida-hero__nums">
+                    <div class="haqida-num">
+                        <span class="haqida-num__value">01</span>
+                        <span class="haqida-num__label">Yopiq hamjamiyat</span>
+                    </div>
+                    <div class="haqida-num">
+                        <span class="haqida-num__value">02</span>
+                        <span class="haqida-num__label">International Desks</span>
+                    </div>
+                    <div class="haqida-num">
+                        <span class="haqida-num__value">03</span>
+                        <span class="haqida-num__label">Partnerlar nazorati</span>
+                    </div>
+                    <div class="haqida-num">
+                        <span class="haqida-num__value">04</span>
+                        <span class="haqida-num__label">Qat'iy maxfiylik</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="haqida-mv">
+                <div class="haqida-mv__card haqida-mv__card--mission">
+                    <div class="haqida-mv__icon"><i class="fas fa-users-gear"></i></div>
+                    <h3>Bizning falsafamiz</h3>
+                    <p>Biz an'anaviy yuridik firma modelidan voz kechdik. Bizning tuzilma — bu ekspertlar kollegiyasi bo'lib, unda har bir loyiha faqat partnerlar tomonidan kuzatib boriladi.</p>
+                </div>
+                <div class="haqida-mv__card haqida-mv__card--vision">
+                    <div class="haqida-mv__icon"><i class="fas fa-globe-asia"></i></div>
+                    <h3>Bizning ko'lamimiz</h3>
+                    <p>O'zbekistonda mustaqil kuch sifatida biz keng xalqaro qamrovga egamiz. International Desks, shu jumladan Turkiya va Ozarbayjon, transchegaraviy bitimlar va nizolarda yagona jamoa sifatida ishlash imkonini beradi.</p>
+                </div>
+                <div class="haqida-mv__card haqida-mv__card--values">
+                    <div class="haqida-mv__icon"><i class="fas fa-gem"></i></div>
+                    <h3>Bizning kredomiz</h3>
+                    <p>Benuqson obro', alohida sifat, a'lo xizmat, professional etikaga qat'iy rioya qilish va mutlaq maxfiylik — bizning asosiy ish tamoyillarimiz.</p>
+                </div>
+            </div>
+
+            <div class="haqida-tarix">
+                <div class="haqida-section-head">
+                    <span class="haqida-section-head__tag">Firma modeli</span>
+                    <h2>Strategik huquqiy ko'prik</h2>
+                </div>
+                <div class="haqida-tl">
+                    <div class="haqida-tl__item">
+                        <div class="haqida-tl__year">01</div>
+                        <div class="haqida-tl__dot"></div>
+                        <div class="haqida-tl__content">
+                            <h4>Yopiq xalqaro hamjamiyat</h4>
+                            <p>Biz O'zbekistonning eng obro'li, yuqori haq to'lanadigan va malakali advokatlari hamda xorijiy hamkorlarni birlashtiramiz.</p>
+                        </div>
+                    </div>
+                    <div class="haqida-tl__item">
+                        <div class="haqida-tl__year">02</div>
+                        <div class="haqida-tl__dot"></div>
+                        <div class="haqida-tl__content">
+                            <h4>Mahalliy bilim va xalqaro tajriba</h4>
+                            <p>Biz O'zbekistonning huquqiy, normativ va siyosiy muhitini chuqur bilamiz, mahalliy madaniyat va biznes yuritish odatlarini tushunamiz; bu xalqaro tajriba bilan birgalikda eng murakkab loyihalarni kuzatib borishimizga imkon beradi.</p>
+                        </div>
+                    </div>
+                    <div class="haqida-tl__item">
+                        <div class="haqida-tl__year">03</div>
+                        <div class="haqida-tl__dot"></div>
+                        <div class="haqida-tl__content">
+                            <h4>O'zbekiston va xalqaro yurisdiksiyalar o'rtasidagi ko'prik</h4>
+                            <p>Kompaniyamiz shunchaki yuridik firma emas, balki O'zbekiston huquqiy tizimlarini xalqaro bozorlar bilan, birinchi navbatda turkiy tilli dunyo doirasida bog'laydigan strategik ko'prikdir.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="haqida-why">
+                <div class="haqida-section-head">
+                    <span class="haqida-section-head__tag">Ishlash tamoyili</span>
+                    <h2>Nima uchun bizni tanlashadi</h2>
+                </div>
+                <div class="haqida-why__grid">
+                    <div class="haqida-why__item">
+                        <div class="haqida-why__icon"><i class="fas fa-user-tie"></i></div>
+                        <div class="haqida-why__content">
+                            <h4>Partnerlar bilan bevosita ishlash</h4>
+                            <p>Advokatlar kollegiyasi modeli bo'yicha ishlaymiz: stajyorlar yoki vositachilarga o'rin yo'q, har bir loyiha shaxsan partnerlar tomonidan yuritiladi.</p>
+                        </div>
+                    </div>
+                    <div class="haqida-why__item">
+                        <div class="haqida-why__icon"><i class="fas fa-shield-alt"></i></div>
+                        <div class="haqida-why__content">
+                            <h4>Mutlaq maxfiylik</h4>
+                            <p>Yopiq hamjamiyat formati va professional etika mijoz ma'lumotlari xavfsizligini yuqori darajada kafolatlaydi.</p>
+                        </div>
+                    </div>
+                    <div class="haqida-why__item">
+                        <div class="haqida-why__icon"><i class="fas fa-scale-balanced"></i></div>
+                        <div class="haqida-why__content">
+                            <h4>Jahon standartlari</h4>
+                            <p>Yevropa va Osiyoning eng yaxshi yuridik an'analari tajribasini o'zlashtirib, eng yuqori jahon standartlari asosida ishlaymiz.</p>
+                        </div>
+                    </div>
+                    <div class="haqida-why__item">
+                        <div class="haqida-why__icon"><i class="fas fa-bridge"></i></div>
+                        <div class="haqida-why__content">
+                            <h4>Turkiy tilli dunyo bilan integratsiya</h4>
+                            <p>O'zbekistonni Turkiya va Ozarbayjon kabi xalqaro yurisdiksiyalar bilan bog'laydigan yagona huquqiy ko'prik sifatida ishlaymiz.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="info-modal" id="huquqModal">
+    <div class="info-modal__header">
+        <div class="info-modal__header-left">
+            <button class="info-modal__back" id="huquqClose"><i class="fas fa-arrow-left"></i> Orqaga</button>
+            <span class="info-modal__label">Huquq amaliyoti</span>
+        </div>
+    </div>
+    <div class="info-modal__body">
+
+        <div class="huquq-container">
+
+            <!-- Hero -->
+            <div class="huquq-hero">
+                <div class="huquq-hero__text">
+                    <span class="huquq-hero__tag">Bizning ixtisoslik sohamiz</span>
+                    <h1 class="huquq-hero__title">Huquq <span>amaliyoti</span></h1>
+                    <p class="huquq-hero__sub">Daria Alijonova huquq firmasi shaxsiy jarohat, fuqarolik va mehnat huquqi bo'yicha O'zbekistonda yetakchi maslahat va vakillik xizmatlarini taqdim etadi.</p>
+                </div>
+                <div class="huquq-hero__icon">
+                    <i class="fas fa-balance-scale"></i>
+                </div>
+            </div>
+
+            <!-- Asosiy sohalar grid -->
+            <div class="huquq-section">
+                <div class="huquq-section__head">
+                    <span class="huquq-section__tag">Amaliyot</span>
+                    <h2>Amaliyot sohalari</h2>
+                    <p>Har bir sohada chuqur tajriba va muvaffaqiyatli ish tarixi</p>
+                </div>
+                <div class="huquq-grid">
+
+                    <div class="huquq-card huquq-card--featured">
+                        <div class="huquq-card__icon"><i class="fas fa-user-injured"></i></div>
+                        <h3>Shaxsiy jarohat</h3>
+                        <p>Turli baxtsiz hodisalardan jabrlanganlarni himoya qilamiz.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Nohaq o'lim</li>
+                            <li><i class="fas fa-check"></i> Ishchi kompensatsiyasi</li>
+                        </ul>
+                        <div class="huquq-card__stat"><span>1200+</span> muvaffaqiyatli ish</div>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-hard-hat"></i></div>
+                        <h3>Mehnat huquqi</h3>
+                        <p>Ish joyidagi jarohat, nohaq ishdan bo'shatish, ish haqi to'lanmasligi va mehnat shartnomasi nizolarida ishchilarni himoya qilamiz.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Ish joyi xavfsizligi</li>
+                            <li><i class="fas fa-check"></i> Nohaq ishdan bo'shatish</li>
+                            <li><i class="fas fa-check"></i> Ishchi kompensatsiyasi</li>
+                            <li><i class="fas fa-check"></i> Mehnat shartnomasi nizolari</li>
+                        </ul>
+                        <div class="huquq-card__stat"><span>800+</span> muvaffaqiyatli ish</div>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-home"></i></div>
+                        <h3>Mulk va uy-joy huquqi</h3>
+                        <p>Uy-joy sotib olish-sotish nizolari, ijaraga berish muammolari, mulk chegarasi va binoning javobgarligi masalalarida professional yordamiz.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Uy-joy nizolari</li>
+                            <li><i class="fas fa-check"></i> Ijara muammolari</li>
+                            <li><i class="fas fa-check"></i> Mulk chegarasi nizolari</li>
+                            <li><i class="fas fa-check"></i> Bino xavfsizligi</li>
+                        </ul>
+                        <div class="huquq-card__stat"><span>650+</span> muvaffaqiyatli ish</div>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-heartbeat"></i></div>
+                        <h3>Tibbiy beparvolik</h3>
+                        <p>Shifokor xatosi, noto'g'ri tashxis, operatsiya paytidagi beparvolik va tibbiy muassasaning javobgarligi bo'yicha da'volar.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Shifokor xatosi</li>
+                            <li><i class="fas fa-check"></i> Noto'g'ri tashxis</li>
+                            <li><i class="fas fa-check"></i> Operatsiya jarohatlari</li>
+                            <li><i class="fas fa-check"></i> Kasalxona javobgarligi</li>
+                        </ul>
+                        <div class="huquq-card__stat"><span>320+</span> muvaffaqiyatli ish</div>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-gavel"></i></div>
+                        <h3>Fuqarolik nizolari</h3>
+                        <p>Shartnoma buzilishi, mol-mulk zarar ko'rishi, mahsulot javobgarligi va boshqa fuqarolik da'volari bo'yicha sud vakillik.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Shartnoma nizolari</li>
+                            <li><i class="fas fa-check"></i> Zarar undirish</li>
+                            <li><i class="fas fa-check"></i> Mahsulot javobgarligi</li>
+                            <li><i class="fas fa-check"></i> Iste'molchi huquqlari</li>
+                        </ul>
+                        <div class="huquq-card__stat"><span>900+</span> muvaffaqiyatli ish</div>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-users"></i></div>
+                        <h3>Oila huquqi</h3>
+                        <p>Ajralish, nafaqa, bolaning vasiyati, meros bo'linishi va oilaviy mulkka oid nizolarda insoniy va professional yondashuv.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Ajralish ishlari</li>
+                            <li><i class="fas fa-check"></i> Bola vasiyati</li>
+                            <li><i class="fas fa-check"></i> Meros nizolari</li>
+                            <li><i class="fas fa-check"></i> Nafaqa masalalari</li>
+                        </ul>
+                        <div class="huquq-card__stat"><span>480+</span> muvaffaqiyatli ish</div>
+                    </div>
+
+                    <div class="huquq-card huquq-card--featured">
+                        <div class="huquq-card__icon"><i class="fas fa-user-shield"></i></div>
+                        <h3>Jinoiy-huquqiy himoya va White-Collar Crime</h3>
+                        <p>Boshqaruvchi sherikning yetakchi ixtisosligi — jinoyat ishlarining barcha bosqichlarida himoya va korporativ tekshiruvlar.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Jinoyat ishlari bo'yicha himoya</li>
+                            <li><i class="fas fa-check"></i> Iqtisodiy va mansabdorlik jinoyatlari</li>
+                            <li><i class="fas fa-check"></i> Komplayens va ichki tekshiruvlar</li>
+                        </ul>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-passport"></i></div>
+                        <h3>Global mobillik va vizaviy xizmatlar «kalit topshirish»</h3>
+                        <p>Viza, VNJ va fuqarolik masalalarini birinchi bosqichdan natijagacha to'liq hamrohlik bilan hal qilamiz.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Barcha toifadagi vizalarni rasmiylashtirish</li>
+                            <li><i class="fas fa-check"></i> VNJ va fuqarolik (O'zbekiston, Turkiya, Ozarbayjon)</li>
+                            <li><i class="fas fa-check"></i> Pasport va rezidensiya masalalari</li>
+                            <li><i class="fas fa-check"></i> Ko'chishda soliq rejalashtirish</li>
+                        </ul>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-sitemap"></i></div>
+                        <h3>Korporativ huquq va M&amp;A</h3>
+                        <p>Investitsion risklarni baholashdan transchegaraviy bitimlargacha biznesni to'liq huquqiy qo'llab-quvvatlash.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Yuridik audit (Due Diligence)</li>
+                            <li><i class="fas fa-check"></i> Qo'shilish va yutib olishlar (M&amp;A)</li>
+                            <li><i class="fas fa-check"></i> Korporativ boshqaruv va minoritarlar himoyasi</li>
+                        </ul>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-satellite"></i></div>
+                        <h3>Innovatsiyalar, raqamli va kosmik huquq</h3>
+                        <p>Boshqaruvchi sherikning noyob nishasi — texnologiya, ma'lumotlar va raqamli aktivlarni tartibga solish.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Kiberhuquq va ma'lumotlarni himoya</li>
+                            <li><i class="fas fa-check"></i> Kosmik huquq</li>
+                            <li><i class="fas fa-check"></i> Fintex va kriptovalyutalar</li>
+                        </ul>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-traffic-light"></i></div>
+                        <h3>Ma'muriy huquq va transport</h3>
+                        <p>Litsenziyalashdan tortib YTH va bojxona nizolarigacha davlat organlari bilan munosabatlarda himoya.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Ma'muriy protseduralar va litsenziyalash</li>
+                            <li><i class="fas fa-check"></i> YTH va huquqdan mahrum qilishda himoya</li>
+                            <li><i class="fas fa-check"></i> Bojxona huquqi va TIF</li>
+                        </ul>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-coins"></i></div>
+                        <h3>Soliqlar, moliya va kadrlar</h3>
+                        <p>Soliq optimizatsiyasi, moliyaviy huquq va kadrlar hujjatlarini yagona tizimda yuritamiz.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Soliq maslahati va optimizatsiya</li>
+                            <li><i class="fas fa-check"></i> Bank va moliya huquqi</li>
+                            <li><i class="fas fa-check"></i> Kadrlar ma'muriyatchiligi</li>
+                        </ul>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-gem"></i></div>
+                        <h3>Shaxsiy kapital (Private Client)</h3>
+                        <p>VIP-mijozlar uchun oilaviy aktivlar, meros va shaxsiy kapitalni to'liq maxfiylikda boshqarish.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Oila va xalqaro meros huquqi</li>
+                            <li><i class="fas fa-check"></i> Shaxsiy kapitalni boshqarish (trast va fondlar)</li>
+                        </ul>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-copyright"></i></div>
+                        <h3>Intellektual mulk (IP) va innovatsiyalarni himoya</h3>
+                        <p>Tovar belgilari, patentlar va mualliflik huquqlarini ro'yxatga olish, monetizatsiya va kontrafaktdan himoya.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Strategik IP himoyasi</li>
+                            <li><i class="fas fa-check"></i> Monetizatsiya va litsenziyalash</li>
+                            <li><i class="fas fa-check"></i> Kontrafaktga qarshi kurash</li>
+                            <li><i class="fas fa-check"></i> IP-audit (Due Diligence)</li>
+                        </ul>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-hand-holding-usd"></i></div>
+                        <h3>Qarzdorlikni undirish va tijoriy nizolar</h3>
+                        <p>Debitorlik qarzini undirish va aktivlarni qaytarish, jumladan murakkab ko'pyurisdiksiyali nizolarda.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Debt Recovery — qarz undirish</li>
+                            <li><i class="fas fa-check"></i> Asset Recovery — aktivlarni qidirish va arest</li>
+                            <li><i class="fas fa-check"></i> TIF doirasida undiruv</li>
+                        </ul>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-ring"></i></div>
+                        <h3>Oila huquqi va aliment majburiyatlari</h3>
+                        <p>VIP-mijozlar uchun aliment, mol-mulkni bo'lish va nikoh shartnomalari — to'liq maxfiylik bilan.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Aliment va ta'minot</li>
+                            <li><i class="fas fa-check"></i> Mol-mulkni bo'lish (xalqaro aktivlar)</li>
+                            <li><i class="fas fa-check"></i> Nikoh shartnomalari (prenup/postnup)</li>
+                        </ul>
+                    </div>
+
+                    <div class="huquq-card">
+                        <div class="huquq-card__icon"><i class="fas fa-globe"></i></div>
+                        <h3>Global mobillik va vizaviy xizmatlar</h3>
+                        <p>O'zbekiston, Turkiya va Ozarbayjonga viza, VNJ, fuqarolik va relokatsiya «kalit topshirish» tamoyilida.</p>
+                        <ul class="huquq-card__list">
+                            <li><i class="fas fa-check"></i> Viza va VNJ rasmiylashtirish</li>
+                            <li><i class="fas fa-check"></i> Fuqarolik va relokatsiya</li>
+                            <li><i class="fas fa-check"></i> O'zbekiston, Turkiya, Ozarbayjon</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Jarayon -->
+            <div class="huquq-process">
+                <div class="huquq-section__head">
+                    <span class="huquq-section__tag">Jarayon</span>
+                    <h2>Biz bilan ishlash bosqichlari</h2>
+                    <p>Oddiy va shaffof — sizga faqat gaplashish kerak</p>
+                </div>
+                <div class="huquq-steps">
+                    <div class="huquq-step">
+                        <div class="huquq-step__num">01</div>
+                        <div class="huquq-step__icon"><i class="fas fa-phone-alt"></i></div>
+                        <h4>Bepul konsultatsiya</h4>
+                        <p>Birinchi qo'ng'iroq yoki uchrashuvda ishingizni bepul baholaymiz.</p>
+                    </div>
+                    <div class="huquq-step">
+                        <div class="huquq-step__num">02</div>
+                        <div class="huquq-step__icon"><i class="fas fa-search"></i></div>
+                        <h4>Ish tahlili</h4>
+                        <p>Barcha dalil-isbotlarni to'plash va strategiya ishlab chiqish.</p>
+                    </div>
+                    <div class="huquq-step">
+                        <div class="huquq-step__num">03</div>
+                        <div class="huquq-step__icon"><i class="fas fa-handshake"></i></div>
+                        <h4>Muzokara yoki sud</h4>
+                        <p>Avval kelishuv; zarur bo'lsa sudda qat'iy himoya qilamiz.</p>
+                    </div>
+                    <div class="huquq-step">
+                        <div class="huquq-step__num">04</div>
+                        <div class="huquq-step__icon"><i class="fas fa-trophy"></i></div>
+                        <h4>G'alaba & to'lov</h4>
+                        <p>Kompensatsiya undirilgandan so'ng g'anorar olinadi.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="huquq-cta">
+                <h2>Ishingizni bepul baholang</h2>
+                <p>Bugun bog'laning — birinchi qadam sizdan, qolgani bizdan</p>
+                <a href="#contact" class="huquq-cta__btn" id="huquqCtaBtn">Bepul konsultatsiya <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     FAQ - KO'P SO'RALADIGAN SAVOLLAR
+═══════════════════════════════════════ -->
+<div class="info-modal" id="faqModal">
+    <div class="info-modal__header">
+        <div class="info-modal__header-left">
+            <button class="info-modal__back" id="faqClose"><i class="fas fa-arrow-left"></i> Orqaga</button>
+            <span class="info-modal__label">Savollar</span>
+        </div>
+    </div>
+    <div class="info-modal__body">
+
+        <div class="faq-container">
+
+            <!-- Hero -->
+            <div class="faq-hero">
+                <div class="faq-hero__icon"><i class="fas fa-question-circle"></i></div>
+                <h1>Ko'p so'raladigan savollar</h1>
+                <p>Eng ko'p uchraydigan savollarga javoblar. Agar savolingiz javobsiz qolgan bo'lsa, biz bilan bog'laning.</p>
+            </div>
+
+            <!-- FAQ Items -->
+            <div class="faq-list">
+
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Shaxsiy jarohat bo'yicha da'vo qanday ochiladi?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Shaxsiy jarohat bo'yicha da'vo ochish uchun avval hujjatlarni to'plash kerak: tibbiy xulosa, voqea joyi fotosuratlari, guvohlar ma'lumotlari va sug'urta kompaniyasi javoblari. Keyin tajribali advokat bilan maslahatlashing va sudga ariza topshiring. Bizning firmamiz barcha bosqichlarda sizga yordam beradi.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Da'vo muddatlari qancha?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>O'zbekiston qonunchiligiga ko'ra, shaxsiy jarohat bo'yicha da'vo muddati 3 yil. Lekin ba'zi hollarda bu muddat qisqarishi yoki uzayishi mumkin. Shuning uchun iloji boricha tezroq advokat bilan bog'lanish tavsiya etiladi.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Kompensatsiya miqdori qanday hisoblanadi?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Kompensatsiya miqdori bir nechta omillarga bog'liq: jarohat darajasi, davolanish xarajatlari, bo'sh vaqt boy berilgan daromad, kelajakdagi tibbiy xarajatlar va og'riq-qayg'u uchun tazminat. Har bir holat alohida baholanadi.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Sug'urta kompaniyasi to'lovni rad etsa nima qilish kerak?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Agar sug'urta kompaniyasi to'lovni asossiz rad etsa, biz sud orqali ularni majbur qilamiz. Ko'p hollarda sud jarayonida sug'urta kompaniyalari kelishuvga rozi bo'lishadi. Biz 15 yillik tajriba bilan bunday ishlami muvaffaqiyatli olib boramiz.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Konsultatsiya pullikmi?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Yo'q! Birinchi konsultatsiyamiz butunlay bepul. Sizning ishingizni tinglaymiz, imkoniyatlarni baholaymiz va qanday yordam bera olishimizni tushuntiramiz. To'lov faqat muvaffaqiyatli natijadan keyin amalga oshiriladi.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Yutmasak to'lov qilishim kerakmi?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Yo'q! Bizning "yutmasak — to'lov yo'q" tamoyilimiz bor. G'alaba qozonmasak, sizdan hech qanday to'lov olinmaydi. Bizning daromadimiz sizning muvaffaqiyatingizga bog'liq.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Mehnat huquqi bo'yicha nima yordam bera olasiz?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Ishdan nohaq bo'shatish, ish haqi to'lanmasligi, ish joyi xavfsizligi buzilishi, diskriminatsiya va boshqa mehnat huquqi masalalarida ish beruvchiga qarshi da'vo ochish, sulh kelishuvlari va sudda vakillik qilamiz.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Oila huquqi bo'yicha ajralish qanday amalga oshiriladi?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Ajralish ham ixtiyoriy (kelishuvli), ham sud orqali amalga oshirilishi mumkin. Bolalar vasiyati, nafaqa miqdori va mulk bo'linishi masalalarini hal qilamiz. Har bir holat uchun individual yondashuv qo'llaniladi.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CTA -->
+            <div class="faq-cta">
+                <h3>Boshqa savollaringiz bormi?</h3>
+                <p>Bepul konsultatsiya uchun hozir bog'laning</p>
+                <a href="tel:+998901234567" class="faq-cta__btn"><i class="fas fa-phone-alt"></i> Qo'ng'iroq qiling</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     HUQUQIY MANBALAR
+═══════════════════════════════════════ -->
+<div class="info-modal" id="manbalarModal">
+    <div class="info-modal__header">
+        <div class="info-modal__header-left">
+            <button class="info-modal__back" id="manbalarClose"><i class="fas fa-arrow-left"></i> Orqaga</button>
+            <span class="info-modal__label">Huquqiy manbalar</span>
+        </div>
+    </div>
+    <div class="info-modal__body">
+
+        <div class="manbalar-container">
+
+            <!-- Hero -->
+            <div class="manbalar-hero">
+                <div class="manbalar-hero__icon"><i class="fas fa-book-open"></i></div>
+                <h1>Huquqiy manbalar</h1>
+                <p>O'zbekiston Respublikasining asosiy qonunlari va me'yoriy hujjatlari bilan tanishing.</p>
+            </div>
+
+            <!-- Kategoriyalar -->
+            <div class="manbalar-grid">
+
+                <div class="manbalar-card">
+                    <div class="manbalar-card__icon"><i class="fas fa-gavel"></i></div>
+                    <h3>Konstitutsiya</h3>
+                    <p>O'zbekiston Respublikasi Konstitutsiyasi — davlatning asosiy qonuni</p>
+                    <a href="#" class="manbalar-card__link">O'qish <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <div class="manbalar-card">
+                    <div class="manbalar-card__icon"><i class="fas fa-file-contract"></i></div>
+                    <h3>Fuqarolik kodeksi</h3>
+                    <p>Fuqarolik huquqi, shartnomalar, mulk huquqi va meros masalalari</p>
+                    <a href="#" class="manbalar-card__link">O'qish <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <div class="manbalar-card">
+                    <div class="manbalar-card__icon"><i class="fas fa-users"></i></div>
+                    <h3>Oila kodeksi</h3>
+                    <p>Nikoh, ajralish, bolalar huquqlari, vasiyatlık va nafaqa masalalari</p>
+                    <a href="#" class="manbalar-card__link">O'qish <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <div class="manbalar-card">
+                    <div class="manbalar-card__icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>Mehnat kodeksi</h3>
+                    <p>Ish shartnomasi, ish haqi, mehnat sharoitlari va huquqlar</p>
+                    <a href="#" class="manbalar-card__link">O'qish <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <div class="manbalar-card">
+                    <div class="manbalar-card__icon"><i class="fas fa-landmark"></i></div>
+                    <h3>Sud to'g'risida</h3>
+                    <p>Sud tizimi, sudlov muddatlari va sud qarorlari</p>
+                    <a href="#" class="manbalar-card__link">O'qish <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <div class="manbalar-card">
+                    <div class="manbalar-card__icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Jinoiy kodeks</h3>
+                    <p>Jinoiy javobgarlik, jazolar va protsessual normalar</p>
+                    <a href="#" class="manbalar-card__link">O'qish <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <div class="manbalar-card">
+                    <div class="manbalar-card__icon"><i class="fas fa-car"></i></div>
+                    <h3>Yo'l harakati qoidalari</h3>
+                    <p>Avtomobil harakati, yo'l-transport hodisalari va javobgarlik</p>
+                    <a href="#" class="manbalar-card__link">O'qish <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <div class="manbalar-card">
+                    <div class="manbalar-card__icon"><i class="fas fa-hospital"></i></div>
+                    <h3>Tibbiy xizmatlar to'g'risida</h3>
+                    <p>Tibbiy yordam huquqlari va shifokor javobgarligi</p>
+                    <a href="#" class="manbalar-card__link">O'qish <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <div class="manbalar-card">
+                    <div class="manbalar-card__icon"><i class="fas fa-home"></i></div>
+                    <h3>Uy-joy qonunchiligi</h3>
+                    <p>Mulk huquqi, ijaraga berish va uy-joy nizolari</p>
+                    <a href="#" class="manbalar-card__link">O'qish <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+            </div>
+
+            <!-- Qo'shimcha resurslar -->
+            <div class="manbalar-extra">
+                <h2>Foydali havolalar</h2>
+                <div class="manbalar-links">
+                    <a href="#" class="manbalar-link"><i class="fas fa-globe"></i> O'zbekiston Qonunlari Milliy bazasi</a>
+                    <a href="#" class="manbalar-link"><i class="fas fa-balance-scale"></i> Oliy Sud rasmiy sayti</a>
+                    <a href="#" class="manbalar-link"><i class="fas fa-gavel"></i> Advokatlar Palatasi</a>
+                    <a href="#" class="manbalar-link"><i class="fas fa-university"></i> Bosh prokuratura</a>
+                    <a href="#" class="manbalar-link"><i class="fas fa-file-alt"></i> Sud qarorlari bazasi</a>
+                    <a href="#" class="manbalar-link"><i class="fas fa-hand-holding-usd"></i> Iste'molchilar huquqlari</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     OFISLAR BO'LIMI
+═══════════════════════════════════════ -->
+<div class="info-modal" id="ofislarModal">
+    <div class="info-modal__header">
+        <div class="info-modal__header-left">
+            <button class="info-modal__back" id="ofislarClose"><i class="fas fa-arrow-left"></i> Orqaga</button>
+            <span class="info-modal__label">Ofislar</span>
+        </div>
+    </div>
+    <div class="info-modal__body">
+
+        <div class="ofislar-container">
+
+            <!-- Hero -->
+            <div class="ofislar-hero">
+                <div class="ofislar-hero__bg"></div>
+                <div class="ofislar-hero__content">
+                    <div class="ofislar-hero__text">
+                        <div class="ofislar-hero__icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <span class="ofislar-hero__tag">Biz bilan shaxsan uchrashing</span>
+                        <h1>Bizning <span>Ofislarimiz</span></h1>
+                        <p>Zamonaviy jihozlangan, qulay joylarda va tajribali mutaxassislar bilan to'ldirilgan ofislarimizda sizga eng yaxshi xizmat ko'rsatamiz.</p>
+                    </div>
+                    <div class="ofislar-hero__stats">
+                        <div class="ofislar-stat">
+                            <div class="ofislar-stat__icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="ofislar-stat__num">3</div>
+                            <div class="ofislar-stat__label">Shahar</div>
+                        </div>
+                        <div class="ofislar-stat">
+                            <div class="ofislar-stat__icon"><i class="fas fa-user-tie"></i></div>
+                            <div class="ofislar-stat__num">50+</div>
+                            <div class="ofislar-stat__label">Advokat</div>
+                        </div>
+                        <div class="ofislar-stat">
+                            <div class="ofislar-stat__icon"><i class="fas fa-headset"></i></div>
+                            <div class="ofislar-stat__num">24/7</div>
+                            <div class="ofislar-stat__label">Qo'llab-quvvatlash</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ofislar Tabs -->
+            <div class="ofislar-tabs">
+                <button class="ofislar-tab active" data-office="toshkent">
+                    <span class="ofislar-tab__city">Toshkent</span>
+                    <span class="ofislar-tab__badge">Bosh ofis</span>
+                </button>
+                <button class="ofislar-tab" data-office="samarqand">
+                    <span class="ofislar-tab__city">Samarqand</span>
+                </button>
+                <button class="ofislar-tab" data-office="navoi">
+                    <span class="ofislar-tab__city">Navoiy</span>
+                </button>
+            </div>
+
+            <!-- Ofislar Content -->
+            <div class="ofislar-content">
+
+                <!-- Toshkent -->
+                <div class="ofislar-panel active" id="toshkent">
+                    <div class="ofislar-split">
+                        <div class="ofislar-visual">
+                            <div class="ofislar-visual__main">
+                                <img src="./image/rasm.jpeg" alt="Toshkent Ofis">
+                                <div class="ofislar-visual__overlay">
+                                    <div class="ofislar-visual__badge">
+                                        <i class="fas fa-star"></i> Bosh ofis
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ofislar-visual__thumbs">
+                                <div class="ofislar-thumb active">
+                                    <img src="./image/rasm.jpeg" alt="Toshkent">
+                                </div>
+                                <div class="ofislar-thumb">
+                                    <img src="./image/sudxona.jpg" alt="Interyer">
+                                </div>
+                                <div class="ofislar-thumb">
+                                    <img src="./image/lawyer.jpg" alt="Jamoa">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ofislar-info">
+                            <div class="ofislar-info__header">
+                                <h2><i class="fas fa-map-pin"></i> Toshkent shahri</h2>
+                                <p class="ofislar-info__address">Yunusobod tumani, Amir Temur shoh ko'chasi 107</p>
+                            </div>
+                            
+                            <div class="ofislar-info__grid">
+                                <div class="ofislar-detail">
+                                    <div class="ofislar-detail__icon"><i class="fas fa-phone-alt"></i></div>
+                                    <div class="ofislar-detail__content">
+                                        <span>Telefon</span>
+                                        <a href="tel:+998712345678">+998 71 234-56-78</a>
+                                    </div>
+                                </div>
+                                <div class="ofislar-detail">
+                                    <div class="ofislar-detail__icon"><i class="fas fa-clock"></i></div>
+                                    <div class="ofislar-detail__content">
+                                        <span>Ish vaqti</span>
+                                        <strong>Dush - Juma: 09:00 - 18:00</strong>
+                                    </div>
+                                </div>
+                                <div class="ofislar-detail">
+                                    <div class="ofislar-detail__icon"><i class="fas fa-users"></i></div>
+                                    <div class="ofislar-detail__content">
+                                        <span>Jamoa</span>
+                                        <strong>15 nafar advokat</strong>
+                                    </div>
+                                </div>
+                                <div class="ofislar-detail">
+                                    <div class="ofislar-detail__icon"><i class="fas fa-envelope"></i></div>
+                                    <div class="ofislar-detail__content">
+                                        <span>Email</span>
+                                        <a href="mailto:toshkent@daria.uz">toshkent@daria.uz</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="ofislar-facts">
+                                <h3><i class="fas fa-building"></i> Ofis imkoniyatlari</h3>
+                                <div class="ofislar-facts__grid">
+                                    <div class="ofislar-fact">
+                                        <i class="fas fa-wifi"></i>
+                                        <span>Tezkor Wi-Fi</span>
+                                    </div>
+                                    <div class="ofislar-fact">
+                                        <i class="fas fa-parking"></i>
+                                        <span>Bepul parking</span>
+                                    </div>
+                                    <div class="ofislar-fact">
+                                        <i class="fas fa-coffee"></i>
+                                        <span>Mehmondo'st</span>
+                                    </div>
+                                    <div class="ofislar-fact">
+                                        <i class="fas fa-wheelchair"></i>
+                                        <span>Merosiz kirish</span>
+                                    </div>
+                                    <div class="ofislar-fact">
+                                        <i class="fas fa-video"></i>
+                                        <span>Video-konferensiya</span>
+                                    </div>
+                                    <div class="ofislar-fact">
+                                        <i class="fas fa-snowflake"></i>
+                                        <span>Konditsioner</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="ofislar-services">
+                                <h3><i class="fas fa-briefcase"></i> Xizmatlar</h3>
+                                <div class="ofislar-services__list">
+                                    <span><i class="fas fa-check-circle"></i> Shaxsiy jarohat da'volari</span>
+                                    <span><i class="fas fa-check-circle"></i> Fuqarolik ishlari</span>
+                                    <span><i class="fas fa-check-circle"></i> Mehnat huquqi</span>
+                                    <span><i class="fas fa-check-circle"></i> Tibbiy beparvolik</span>
+                                    <span><i class="fas fa-check-circle"></i> Meros masalalari</span>
+                                    <span><i class="fas fa-check-circle"></i> Mulk huquqi</span>
+                                </div>
+                            </div>
+
+                            <div class="ofislar-actions">
+                                <a href="tel:+998712345678" class="ofislar-btn ofislar-btn--primary">
+                                    <i class="fas fa-phone-alt"></i> Qo'ng'iroq
+                                </a>
+                                <a href="#" class="ofislar-btn ofislar-btn--secondary">
+                                    <i class="fas fa-calendar-check"></i> Uchrashuv
+                                </a>
+                                <a href="#" class="ofislar-btn ofislar-btn--outline">
+                                    <i class="fas fa-directions"></i> Yo'nalish
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Samarqand -->
+                <div class="ofislar-panel" id="samarqand">
+                    <div class="ofislar-split">
+                        <div class="ofislar-visual">
+                            <div class="ofislar-visual__main">
+                                <img src="./image/sudxona.jpg" alt="Samarqand Ofis">
+                                <div class="ofislar-visual__overlay"></div>
+                            </div>
+                            <div class="ofislar-visual__thumbs">
+                                <div class="ofislar-thumb active">
+                                    <img src="./image/sudxona.jpg" alt="Samarqand">
+                                </div>
+                                <div class="ofislar-thumb">
+                                    <img src="./image/lawyer.jpg" alt="Jamoa">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ofislar-info">
+                            <div class="ofislar-info__header">
+                                <h2><i class="fas fa-map-pin"></i> Samarqand shahri</h2>
+                                <p class="ofislar-info__address">O'zbekiston ko'chasi 45</p>
+                            </div>
+                            
+                            <div class="ofislar-info__grid">
+                                <div class="ofislar-detail">
+                                    <div class="ofislar-detail__icon"><i class="fas fa-phone-alt"></i></div>
+                                    <div class="ofislar-detail__content">
+                                        <span>Telefon</span>
+                                        <a href="tel:+998662345678">+998 66 234-56-78</a>
+                                    </div>
+                                </div>
+                                <div class="ofislar-detail">
+                                    <div class="ofislar-detail__icon"><i class="fas fa-clock"></i></div>
+                                    <div class="ofislar-detail__content">
+                                        <span>Ish vaqti</span>
+                                        <strong>Dush - Juma: 09:00 - 17:00</strong>
+                                    </div>
+                                </div>
+                                <div class="ofislar-detail">
+                                    <div class="ofislar-detail__icon"><i class="fas fa-users"></i></div>
+                                    <div class="ofislar-detail__content">
+                                        <span>Jamoa</span>
+                                        <strong>8 nafar mutaxassis</strong>
+                                    </div>
+                                </div>
+                                <div class="ofislar-detail">
+                                    <div class="ofislar-detail__icon"><i class="fas fa-envelope"></i></div>
+                                    <div class="ofislar-detail__content">
+                                        <span>Email</span>
+                                        <a href="mailto:samarqand@daria.uz">samarqand@daria.uz</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="ofislar-facts">
+                                <h3><i class="fas fa-building"></i> Ofis imkoniyatlari</h3>
+                                <div class="ofislar-facts__grid">
+                                    <div class="ofislar-fact">
+                                        <i class="fas fa-wifi"></i>
+                                        <span>Wi-Fi</span>
+                                    </div>
+                                    <div class="ofislar-fact">
+                                        <i class="fas fa-coffee"></i>
+                                        <span>Mehmondo'st</span>
+                                    </div>
+                                    <div class="ofislar-fact">
+                                        <i class="fas fa-wheelchair"></i>
+                                        <span>Merosiz kirish</span>
+                                    </div>
+                                    <div class="ofislar-fact">
+                                        <i class="fas fa-video"></i>
+                                        <span>Video-konferensiya</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="ofislar-services">
+                                <h3><i class="fas fa-briefcase"></i> Xizmatlar</h3>
+                                <div class="ofislar-services__list">
+                                    <span><i class="fas fa-check-circle"></i> Bepul maslahat</span>
+                                    <span><i class="fas fa-check-circle"></i> Hujjat tayyorlash</span>
+                                    <span><i class="fas fa-check-circle"></i> Sud vakilligi</span>
+                                    <span><i class="fas fa-check-circle"></i> Konsultatsiya</span>
+                                </div>
+                            </div>
+
+                            <div class="ofislar-actions">
+                                <a href="tel:+998662345678" class="ofislar-btn ofislar-btn--primary">
+                                    <i class="fas fa-phone-alt"></i> Qo'ng'iroq
+                                </a>
+                                <a href="#" class="ofislar-btn ofislar-btn--secondary">
+                                    <i class="fas fa-calendar-check"></i> Uchrashuv
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navoiy -->
+                <div class="ofislar-panel" id="navoi">
+                    <div class="ofislar-split">
+                        <div class="ofislar-visual">
+                            <div class="ofislar-visual__main">
+                                <img src="./image/sudxona.jpg" alt="Navoiy Ofis">
+                                <div class="ofislar-visual__overlay"></div>
+                            </div>
+                            <div class="ofislar-visual__thumbs">
+                                <div class="ofislar-thumb active">
+                                    <img src="./image/sudxona.jpg" alt="Navoiy">
+                                </div>
+                                <div class="ofislar-thumb">
+                                    <img src="./image/lawyer.jpg" alt="Jamoa">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ofislar-info">
+                            <div class="ofislar-info__header">
+                                <h2><i class="fas fa-map-pin"></i> Navoiy shahri</h2>
+                                <p class="ofislar-info__address">Istiqlol ko'chasi 12</p>
+                            </div>
+                            
+                            <div class="ofislar-info__grid">
+                                <div class="ofislar-detail">
+                                    <div class="ofislar-detail__icon"><i class="fas fa-phone-alt"></i></div>
+                                    <div class="ofislar-detail__content">
+                                        <span>Telefon</span>
+                                        <a href="tel:+998792345678">+998 79 234-56-78</a>
+                                    </div>
+                                </div>
+                                <div class="ofislar-detail">
+                                    <div class="ofislar-detail__icon"><i class="fas fa-clock"></i></div>
+                                    <div class="ofislar-detail__content">
+                                        <span>Ish vaqti</span>
+                                        <strong>Dush - Juma: 09:00 - 17:00</strong>
+                                    </div>
+                                </div>
+                                <div class="ofislar-detail">
+                                    <div class="ofislar-detail__icon"><i class="fas fa-users"></i></div>
+                                    <div class="ofislar-detail__content">
+                                        <span>Jamoa</span>
+                                        <strong>5 nafar mutaxassis</strong>
+                                    </div>
+                                </div>
+                                <div class="ofislar-detail">
+                                    <div class="ofislar-detail__icon"><i class="fas fa-envelope"></i></div>
+                                    <div class="ofislar-detail__content">
+                                        <span>Email</span>
+                                        <a href="mailto:navoi@daria.uz">navoi@daria.uz</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="ofislar-facts">
+                                <h3><i class="fas fa-building"></i> Ofis imkoniyatlari</h3>
+                                <div class="ofislar-facts__grid">
+                                    <div class="ofislar-fact">
+                                        <i class="fas fa-wifi"></i>
+                                        <span>Wi-Fi</span>
+                                    </div>
+                                    <div class="ofislar-fact">
+                                        <i class="fas fa-wheelchair"></i>
+                                        <span>Merosiz kirish</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="ofislar-services">
+                                <h3><i class="fas fa-briefcase"></i> Xizmatlar</h3>
+                                <div class="ofislar-services__list">
+                                    <span><i class="fas fa-check-circle"></i> Maslahat</span>
+                                    <span><i class="fas fa-check-circle"></i> Hujjatlashtirish</span>
+                                    <span><i class="fas fa-check-circle"></i> Alohida uchrashuv</span>
+                                </div>
+                            </div>
+
+                            <div class="ofislar-actions">
+                                <a href="tel:+998792345678" class="ofislar-btn ofislar-btn--primary">
+                                    <i class="fas fa-phone-alt"></i> Qo'ng'iroq
+                                </a>
+                                <a href="#" class="ofislar-btn ofislar-btn--secondary">
+                                    <i class="fas fa-calendar-check"></i> Uchrashuv
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Quick Contact -->
+            <div class="ofislar-quick">
+                <div class="ofislar-quick__icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <div class="ofislar-quick__text">
+                    <h3>Uyda uchrashuv</h3>
+                    <p>Kelishuv asosida ixtiyoriy manzilga chiqamiz</p>
+                </div>
+                <a href="tel:+998901234567" class="ofislar-quick__btn">
+                    <i class="fas fa-phone"></i> Bog'lanish
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════
+     JAMOA A'ZOSI PROFILI — Daria Alijonova
+═══════════════════════════════════════ -->
+<div class="info-modal" id="lawyerDariaModal">
+    <div class="info-modal__header">
+        <div class="info-modal__header-left">
+            <button class="info-modal__back"><i class="fas fa-arrow-left"></i> Orqaga</button>
+            <span class="info-modal__label">Jamoa a'zosi</span>
+        </div>
+    </div>
+    <div class="info-modal__body">
+        <div class="lp-wrap">
+
+            <div class="lp-hero">
+                <div class="lp-hero__photo">
+                    <img src="./image/IMG_9952.JPG" alt="Daria Alijonova">
+                </div>
+                <div class="lp-hero__info">
+                    <span class="lp-hero__eyebrow"><i class="fas fa-scale-balanced"></i> Boshqaruvchi partner</span>
+                    <h1 class="lp-hero__name">Daria Alijonova</h1>
+                    <p class="lp-hero__role">Jinoyat ishlari bo'yicha advokat | Boshqaruvchi partner (Managing Partner) | Xalqaro darajadagi ekspert</p>
+                    <div class="lp-chips">
+                        <span class="lp-chip">Xalqaro raqamli huquq</span>
+                        <span class="lp-chip">Jinoyat huquqi</span>
+                        <span class="lp-chip">Kosmik huquq</span>
+                        <span class="lp-chip">Kiberxavfsizlik</span>
+                        <span class="lp-chip">Xalqaro aloqalar</span>
+                    </div>
+                    <div class="lp-meta">
+                        <span class="lp-meta__item"><i class="fas fa-briefcase"></i> 11+ yil tajriba</span>
+                        <span class="lp-meta__item"><i class="fas fa-gavel"></i> Sud tizimida amaliy tajriba</span>
+                        <span class="lp-meta__item"><i class="fas fa-location-dot"></i> O'zbekiston · Xalqaro</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lp-divider"></div>
+
+            <div class="lp-section lp-section--intro">
+                <p>Xalqaro raqamli huquq yo'nalishida hamda sud tizimida ko'p yillik amaliy tajribaga ega yurist. Xalqaro raqamli huquq va jinoyat huquqi bo'yicha mutaxassis.</p>
+            </div>
+
+            <div class="lp-section">
+                <div class="lp-section__head">
+                    <div class="lp-section__icon"><i class="fas fa-user-tie"></i></div>
+                    <h2 class="lp-section__title">Boshqaruvchi partner</h2>
+                </div>
+                <p>Ushbu bo'lim yetakchi firmalar formatidan foydalanadi: shaxsiy brendni ekspertlikning aniq ko'rsatkichlari bilan uyg'unlashtirish.</p>
+                <p>Dariya Alijonova — yurisprudensiyada 11 yildan ortiq tajribaga ega yuqori malakali advokat.</p>
+            </div>
+
+            <div class="lp-section">
+                <div class="lp-section__head">
+                    <div class="lp-section__icon"><i class="fas fa-gavel"></i></div>
+                    <h2 class="lp-section__title">Sud tizimidagi fundamental tajriba</h2>
+                </div>
+                <p>Dariya faoliyatini sud hokimiyati ichida boshlagan, jinoyat sudlov ishlarini yuritish sohasida mas'ul lavozimlarni egallagan. Bu unga jarayonlarga "rentgen" nigohi bilan qarash imkonini beradi, tizimni ichkaridan bilgan holda mijozlarni samarali himoya qilishga imkon yaratadi.</p>
+            </div>
+
+            <div class="lp-section">
+                <div class="lp-section__head">
+                    <div class="lp-section__icon"><i class="fas fa-satellite"></i></div>
+                    <h2 class="lp-section__title">Kelajak ixtisoslashuvi</h2>
+                </div>
+                <p>Markaziy Osiyoda kam sonli ekspertlardan biri bo'lib, kosmik huquq, kiberxavfsizlik va xalqaro raqamli huquq bo'yicha mutaxassisdir.</p>
+            </div>
+
+            <div class="lp-section">
+                <div class="lp-section__head">
+                    <div class="lp-section__icon"><i class="fas fa-globe"></i></div>
+                    <h2 class="lp-section__title">Xalqaro arbiter</h2>
+                </div>
+                <p>O'zbekiston va xorijiy yurisdiksiyalar o'rtasida huquqiy aloqalarni yo'lga qo'yishga ixtisoslashgan, birinchi navbatda turkiy tilli davlatlarni birlashtiradi.</p>
+            </div>
+
+            <div class="lp-quote">
+                <div class="lp-quote__mark"><i class="fas fa-quote-left"></i></div>
+                <p>"Huquq chegaralarni bilmaydi — u yo'q joyda ko'priklar quradi".</p>
+            </div>
+
+            <div class="lp-firm">
+                <div class="lp-firm__logo"><i class="fas fa-scale-balanced"></i></div>
+                <h3 class="lp-firm__name">Daria Alijonova</h3>
+                <p class="lp-firm__loc">Boshqaruvchi partner · Xalqaro darajadagi ekspert</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- Theme toggle -->
+<button class="theme-toggle" id="themeToggle" aria-label="Tema almashtirish">
+    <i class="fas fa-sun" id="themeIcon"></i>
+</button>
+
+<!-- Back to top -->
+<a href="#hero" class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/2.6.2/countUp.umd.js"></script>
+
+<script src="script.js"></script>
+
+<!-- 3 tilli tarjima dvigateli (UZ / RU / EN) -->
+<script src="i18n.js"></script>
+
+<!-- O'zbekiston Yuridik Xizmatlar Katalogi Modal -->
+<div id="uzCatalogModal"></div>
+<script src="uz-catalog.js"></script>
+
+<!-- Türkiye Avukatlık Hizmetleri Kataloğu Modal -->
+<div id="trCatalogModal"></div>
+<script src="tr-catalog.js"></script>
+
+</body>
+</html>
